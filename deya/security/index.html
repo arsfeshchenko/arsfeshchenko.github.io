@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Безпека — Дея</title>
+  <style>
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--bg:#eff5fb;--ink:#122942;--body:#2c445b;--quiet:#52687d;--link:#065dac;--sheet:white;--line:#d9e4ee;--tint:#e3f1ff}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.62 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+main{max-width:770px;margin:0 auto;padding:26px 18px 52px}
+header,nav,footer,.brand,.langs{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header{justify-content:space-between;margin:0 4px 20px}
+.brand{font-size:24px;font-weight:750;color:var(--ink);letter-spacing:-.6px}
+svg{width:36px;height:36px}
+.langs{font-size:14px;gap:2px}
+a{color:var(--link);text-underline-offset:3px;overflow-wrap:anywhere}
+header a,nav a,footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none;padding:0 11px;border-radius:16px}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid #408fed;outline-offset:2px}
+header [aria-current]{background:var(--sheet);color:var(--ink)}
+article{scroll-margin-top:140px;background:var(--sheet);border:1px solid var(--line);border-radius:26px;padding:26px 42px 18px}
+nav,footer{font-size:15px;gap:2px}
+nav{border-bottom:1px solid var(--line);padding:0 0 18px}
+nav [aria-current]{background:var(--tint)}
+h1,h2{color:var(--ink);line-height:1.16;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(1.7rem,4.8vw,2.55rem);margin:30px 0 10px;overflow-wrap:anywhere}
+h2{font-size:1.36rem;margin:32px 0 10px}
+time{display:block;color:var(--quiet);font-size:14px}
+p{margin:12px 0 18px}
+time+p{font-size:1.08em;color:var(--ink);margin-top:22px}
+footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
+@media(max-width:540px){main{padding:14px 10px 28px}header{gap:3px;margin-bottom:12px}.brand{font-size:20px;gap:6px}svg{width:30px;height:30px}article{padding:15px 18px 12px;border-radius:21px}nav,footer{font-size:14px;justify-content:space-between;gap:0}nav a,footer a,header a{padding:0 6px}.langs{font-size:13px}nav{padding-bottom:12px}h1{margin-top:23px}body{font-size:16px}}
+@media(prefers-color-scheme:dark){:root{--bg:#10151c;--ink:#f4f8fc;--body:#d6e1ec;--quiet:#a5b7cb;--link:#8bc6ff;--sheet:#1b2430;--line:#324358;--tint:#233f5b}}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="13" fill="#096fcf"/><path d="M5 29 15 12l4 7 5-10 11 20H5Z" fill="#fff"/><path d="M13 29c12-6 4-7 14-10-5 4 3 6-5 10" fill="#5ab6ff"/></svg><span>Дея</span></div>
+    <div class="langs"><a lang="uk" hreflang="uk" href="#uk">Українська</a><a lang="pl" hreflang="pl" href="#pl">Polski</a><a lang="en" hreflang="en" href="#en">English</a></div>
+  </header>
+  <article id="uk" lang="uk">
+    <nav><a href="../privacy/#uk">Приватність</a><a href="../security/#uk" aria-current="page">Безпека</a><a href="../terms/#uk">Умови</a></nav>
+    <h1>Безпека</h1>
+    <time datetime="2026-12-26">Оновлено 26 грудня 2026 року</time>
+    <p>Якщо ви більше не хочете показувати свою локацію, відкрийте «Друзі» й вимкніть «Ділитися геопозицією». Щоб припинити участь у групі, натисніть «Вийти з групи».</p>
+    <h2>Якщо посилання потрапило не тим людям</h2>
+    <p>Кожен, хто отримав повне чинне посилання, може приєднатися й бачити локації, якими діляться учасники. Надсилайте запрошення приватно. Ім’я та колір аватара вибирає сам учасник, тому перевіряйте незнайомі імена іншим каналом зв’язку.</p>
+    <p>Якщо помітили сторонню людину, вимкніть поширення, попередьте друзів і за потреби створіть нову групу після виходу зі старої. Завершення дії запрошення не виключає тих, хто вже приєднався. Вихід однієї людини не закриває групу для інших.</p>
+    <h2>Як захищено доступ</h2>
+    <p>Дея передає дані групи до Firebase через захищене з’єднання. Firebase Authentication і правила доступу Firestore обмежують читання локацій у застосунку учасниками активної групи. Кожен учасник може змінювати лише власний профіль і локацію. Дані обробляються на сервері. Інші учасники можуть зберегти побачене, наприклад на скриншоті.</p>
+    <p>Без інтернету оновлення на пристрої зупиняються після вимкнення поширення, але запит на видалення останньої точки може чекати на з’єднання. Відкрийте Дею з доступом до мережі й перевірте перемикач. За потреби відкличте доступ до геолокації в параметрах iPhone.</p>
+    <h2>На схилі</h2>
+    <p>Точка на мапі показує останнє відоме місце. Зверніть увагу на час оновлення. GPS, зв’язок, заряд батареї та обмеження iOS можуть вплинути на точність і частоту оновлень. У разі небезпеки звертайтеся до рятувальників курорту або місцевих екстрених служб. Дея не надсилає сигналу SOS.</p>
+    <h2>Повідомити про проблему</h2>
+    <p>Напишіть приватно на <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>. Опишіть, що сталося, коли це було та якою версією Деї ви користуєтеся. Не надсилайте паролів, кодів, повних посилань-запрошень чи чужих координат. Приховайте імена й локації на скриншотах.</p>
+    <footer><a href="../privacy/#uk">Приватність</a><a href="../security/#uk" aria-current="page">Безпека</a><a href="../terms/#uk">Умови</a></footer>
+  </article>
+  <article id="pl" lang="pl">
+    <nav><a href="../privacy/#pl">Prywatność</a><a href="../security/#pl" aria-current="page">Bezpieczeństwo</a><a href="../terms/#pl">Regulamin</a></nav>
+    <h1>Bezpieczeństwo</h1>
+    <time datetime="2026-12-26">Aktualizacja 26 grudnia 2026 r.</time>
+    <p>Jeśli nie chcesz już pokazywać, gdzie jesteś, otwórz sekcję „Znajomi” i wyłącz „Udostępniaj lokalizację”. Aby opuścić grupę, wybierz „Wyjdź z grupy”.</p>
+    <h2>Gdy link trafi w niepowołane ręce</h2>
+    <p>Każdy, kto ma pełny i ważny link, może dołączyć i zobaczyć lokalizacje udostępniane przez grupę. Wysyłaj zaproszenia prywatnie. Uczestnicy sami wybierają imię i kolor awatara. Jeśli nie rozpoznajesz kogoś na liście, potwierdź jego tożsamość poza aplikacją.</p>
+    <p>Jeśli w grupie jest ktoś obcy, wyłącz udostępnianie i uprzedź znajomych. W razie potrzeby opuść grupę i utwórz nową. Wygaśnięcie linku nie usuwa osób, które już dołączyły. Gdy jedna osoba wychodzi, grupa nadal działa dla pozostałych.</p>
+    <h2>Jak chronimy dostęp</h2>
+    <p>Deya przesyła dane grupy do Firebase przez szyfrowane połączenie. Firebase Authentication i reguły dostępu Firestore pozwalają odczytać lokalizacje w aplikacji tylko członkom aktywnej grupy. Każdy może zmieniać tylko swój profil i własną lokalizację. Dane są przetwarzane na serwerze. Inni uczestnicy mogą zachować to, co widzą, np. na zrzucie ekranu.</p>
+    <p>Po wyłączeniu udostępniania telefon przestaje wysyłać nowe lokalizacje. Bez internetu żądanie usunięcia ostatniego punktu może czekać na połączenie. Otwórz aplikację po odzyskaniu dostępu do sieci i sprawdź ustawienie. W razie potrzeby cofnij dostęp do lokalizacji w ustawieniach iPhone’a.</p>
+    <h2>Na stoku</h2>
+    <p>Punkt na mapie pokazuje ostatnią znaną lokalizację. Sprawdź czas aktualizacji. Dokładność i częstotliwość zależą m.in. od sygnału GPS, zasięgu, baterii i ograniczeń iOS. W razie zagrożenia skontaktuj się z ratownikami na stoku lub lokalnymi służbami ratunkowymi. Deya nie wysyła sygnału SOS.</p>
+    <h2>Zgłoś problem</h2>
+    <p>Napisz prywatnie na <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>. Opisz, co i kiedy się stało, i podaj wersję aplikacji. Nie wysyłaj haseł, kodów, pełnych linków z zaproszeniem ani cudzych współrzędnych. Na zrzutach ekranu zasłoń imiona i lokalizacje.</p>
+    <footer><a href="../privacy/#pl">Prywatność</a><a href="../security/#pl" aria-current="page">Bezpieczeństwo</a><a href="../terms/#pl">Regulamin</a></footer>
+  </article>
+  <article id="en" lang="en">
+    <nav><a href="../privacy/#en">Privacy</a><a href="../security/#en" aria-current="page">Security</a><a href="../terms/#en">Terms</a></nav>
+    <h1>Security and safety</h1>
+    <time datetime="2026-12-26">Updated December 26, 2026</time>
+    <p>To stop showing your location, open Friends and turn off location sharing. To end your membership, choose Leave Group.</p>
+    <h2>If a link reaches the wrong person</h2>
+    <p>Anyone with a complete, valid link can join and see locations shared with the group. Send invitations privately. Members choose their own names and avatar colors. If you do not recognize someone, check who they are outside the app.</p>
+    <p>If you see an unexpected member, turn off sharing and alert your friends. If needed, leave and create a new group. Expiring an invitation does not remove existing members. One person leaving does not close the group for everyone else.</p>
+    <h2>How access works</h2>
+    <p>Deya sends group data to Firebase over an encrypted connection. Firebase Authentication and Firestore access rules limit in-app access to shared locations to members of the active group. Each member can edit only their own profile and location. Servers process this data. Other members can keep what they see, for example in a screenshot.</p>
+    <p>Turning off sharing stops new updates on your phone. While offline, the request to remove the last point may wait for a connection. Reopen Deya online and check the sharing switch. You can also revoke location access in iPhone Settings.</p>
+    <h2>On the slopes</h2>
+    <p>A map marker shows the last known location. Check its age. GPS reception, network coverage, battery and iOS restrictions can affect accuracy and update frequency. In an emergency, contact ski patrol or local emergency services. Deya does not send an SOS.</p>
+    <h2>Report a security issue</h2>
+    <p>Email <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a> privately. Describe what happened, when it happened and your app version. Do not include passwords, codes, full invitation links or anyone else’s coordinates. Hide names and locations in screenshots.</p>
+    <footer><a href="../privacy/#en">Privacy</a><a href="../security/#en" aria-current="page">Security</a><a href="../terms/#en">Terms</a></footer>
+  </article>
+</main>
+<script>
+function selectLanguage(){
+  const options = ['uk','pl','en'];
+  const requested = location.hash.slice(1);
+  const preferred = (navigator.languages || [navigator.language]).map(l => l.split('-')[0]);
+  const language = options.includes(requested) ? requested : preferred.find(l => options.includes(l)) || 'uk';
+  document.documentElement.lang = language;
+  for(const section of document.querySelectorAll('article')) section.hidden = section.lang !== language;
+  for(const a of document.querySelectorAll('header a')) {
+    if(a.lang === language) a.setAttribute('aria-current','true');
+    else a.removeAttribute('aria-current');
+  }
+  document.querySelector('.brand span').textContent = language === 'uk' ? 'Дея' : 'Deya';
+  document.title = document.getElementById(language).querySelector('h1').textContent + ' — ' + document.querySelector('.brand span').textContent;
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',selectLanguage);
+selectLanguage();
+</script>
+</body>
+</html>

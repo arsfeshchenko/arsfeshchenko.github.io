@@ -3,27 +3,117 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
   <title>Умови використання — Дея</title>
-  <style>body{font-family:system-ui,-apple-system,sans-serif;line-height:1.65;color:#172d42;background:#f2f7fc;margin:0}main{max-width:720px;margin:6vh auto;padding:32px;background:white;border-radius:20px}h1,h2{line-height:1.2}a{color:#116ac4}small{color:#64788b}@media(max-width:760px){main{margin:0;border-radius:0;min-height:100vh;padding:28px 22px;box-sizing:border-box}}</style>
+  <style>
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--bg:#eff5fb;--ink:#122942;--body:#2c445b;--quiet:#52687d;--link:#065dac;--sheet:white;--line:#d9e4ee;--tint:#e3f1ff}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.62 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+main{max-width:770px;margin:0 auto;padding:26px 18px 52px}
+header,nav,footer,.brand,.langs{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header{justify-content:space-between;margin:0 4px 20px}
+.brand{font-size:24px;font-weight:750;color:var(--ink);letter-spacing:-.6px}
+svg{width:36px;height:36px}
+.langs{font-size:14px;gap:2px}
+a{color:var(--link);text-underline-offset:3px;overflow-wrap:anywhere}
+header a,nav a,footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none;padding:0 11px;border-radius:16px}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid #408fed;outline-offset:2px}
+header [aria-current]{background:var(--sheet);color:var(--ink)}
+article{scroll-margin-top:140px;background:var(--sheet);border:1px solid var(--line);border-radius:26px;padding:26px 42px 18px}
+nav,footer{font-size:15px;gap:2px}
+nav{border-bottom:1px solid var(--line);padding:0 0 18px}
+nav [aria-current]{background:var(--tint)}
+h1,h2{color:var(--ink);line-height:1.16;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(1.7rem,4.8vw,2.55rem);margin:30px 0 10px;overflow-wrap:anywhere}
+h2{font-size:1.36rem;margin:32px 0 10px}
+time{display:block;color:var(--quiet);font-size:14px}
+p{margin:12px 0 18px}
+time+p{font-size:1.08em;color:var(--ink);margin-top:22px}
+footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
+@media(max-width:540px){main{padding:14px 10px 28px}header{gap:3px;margin-bottom:12px}.brand{font-size:20px;gap:6px}svg{width:30px;height:30px}article{padding:15px 18px 12px;border-radius:21px}nav,footer{font-size:14px;justify-content:space-between;gap:0}nav a,footer a,header a{padding:0 6px}.langs{font-size:13px}nav{padding-bottom:12px}h1{margin-top:23px}body{font-size:16px}}
+@media(prefers-color-scheme:dark){:root{--bg:#10151c;--ink:#f4f8fc;--body:#d6e1ec;--quiet:#a5b7cb;--link:#8bc6ff;--sheet:#1b2430;--line:#324358;--tint:#233f5b}}
+  </style>
 </head>
-<body><main>
-  <h1>Умови використання</h1>
-  <p>Застосунок Дея допомагає орієнтуватися на карті Буковеля.</p>
-  <p>Для використання застосунку ознайомтеся зі <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">стандартною ліцензійною угодою Apple для застосунків (EULA)</a>.</p>
-  <h2>Підписки</h2>
-  <p>У застосунку можуть бути доступні підписки на один тиждень або один місяць. Ціну, тривалість та умови будь-якого пробного періоду буде показано перед підтвердженням покупки. Пробна пропозиція надається користувачам, які відповідають умовам Apple.</p>
-  <p>Оплата обробляється Apple. Підписка поновлюється автоматично, якщо її не скасувати до завершення поточного періоду. Керувати підпискою та скасувати її можна в налаштуваннях облікового запису Apple. Умови оплати, скасування та повернення коштів визначаються Apple і застосовним законодавством.</p>
-  <h2>Карта, маршрути та відповідальність</h2>
-  <p>Дея надає карту, інформацію про траси, витяги та заклади, а також пропонує маршрути для ознайомлення. Дані можуть бути неповними, неточними або оновлюватися із затримкою. Стан витягів і трас, доступність проходів, погода та інші умови можуть змінюватися.</p>
-  <p>Перед поїздкою та під час катання перевіряйте актуальну інформацію в курорту, зважайте на знаки, оголошення та вказівки персоналу. Самостійно оцінюйте свої навички й умови на місці та обирайте безпечний маршрут.</p>
-  <p>Розробник не керує витягами, трасами чи закладами та не відповідає за їхню роботу, стан або дії третіх осіб. Відповідальність розробника за використання інформації застосунку обмежується в межах, дозволених застосовним законодавством. Ці умови не обмежують прав споживача, які гарантує закон.</p>
-  <h2>Зв’язок</h2>
-  <p>Запитання щодо застосунку: <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>.</p>
-  <hr>
-  <h2 lang="en">Terms of Use</h2>
-  <p lang="en">Please review <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s Standard Licensed Application End User License Agreement</a>. Weekly and monthly subscriptions may be offered in the app. The applicable price, duration, and any eligible trial are shown before purchase. Subscriptions renew automatically unless cancelled before the end of the current period. Manage or cancel in your Apple Account settings; Apple processes payments and handles refunds subject to its terms and applicable law.</p>
-  <h3 lang="en">Map, routes and liability</h3>
-  <p lang="en">Deya provides a map, information about ski runs, lifts and places, and suggested routes for informational purposes. Data may be incomplete, inaccurate or delayed. Conditions, including lift and trail operations, access and weather, can change. Check current information with the resort, follow signs and staff instructions, and assess local conditions and your ability when choosing a route.</p>
-  <p lang="en">The developer does not operate the lifts, runs or venues and is not responsible for their operation, condition or the actions of third parties. The developer's liability for use of the app's information is limited to the extent permitted by applicable law. These terms do not limit consumer rights guaranteed by law.</p>
-  <p lang="en">Contact: <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>.</p>
-</main></body></html>
+<body>
+<main>
+  <header>
+    <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="13" fill="#096fcf"/><path d="M5 29 15 12l4 7 5-10 11 20H5Z" fill="#fff"/><path d="M13 29c12-6 4-7 14-10-5 4 3 6-5 10" fill="#5ab6ff"/></svg><span>Дея</span></div>
+    <div class="langs"><a lang="uk" hreflang="uk" href="#uk">Українська</a><a lang="pl" hreflang="pl" href="#pl">Polski</a><a lang="en" hreflang="en" href="#en">English</a></div>
+  </header>
+  <article id="uk" lang="uk">
+    <nav><a href="../privacy/#uk">Приватність</a><a href="../security/#uk">Безпека</a><a href="../terms/#uk" aria-current="page">Умови</a></nav>
+    <h1>Умови використання</h1>
+    <time datetime="2026-12-26">Оновлено 26 грудня 2026 року</time>
+    <p>Дея допомагає планувати маршрути, знаходити витяги й бачити друзів на схилах. Набір функцій і покриття залежать від курорту та версії застосунку. Для Деї діє <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">стандартна ліцензійна угода Apple (EULA)</a>.</p>
+    <h2>Мапа, маршрути й статуси витягів</h2>
+    <p>Мапа, позначки закладів і запропоновані маршрути мають довідковий характер. Дані можуть бути неповними, неточними або застарілими. Позначка витягу чи траси на мапі не означає, що вони відкриті. Навіть за наявності статусу зміни на схилі можуть відображатися із затримкою.</p>
+    <p>Для Буковеля Дея періодично запитує дані курорту. На мапах Szczyrk, Zieleniec і Białka Tatrzańska, якщо вони доступні у вашій версії, Дея наразі не оновлює статуси автоматично. Перевіряйте інформацію в операторів курортів — <a href="https://bukovel.com/status">Bukovel</a>, <a href="https://www.szczyrkowski.pl/resort/mapa-trasy-i-koleje">Szczyrk</a>, <a href="https://zieleniec.pl/zima/aktualne-warunki">Zieleniec</a>, <a href="https://bialkatatrzanska.pl/apps/map/">Białka Tatrzańska</a>.</p>
+    <p>На місці керуйтеся знаками, оголошеннями й вказівками персоналу. Враховуйте погоду, видимість, стан снігу та власні навички. Не виходьте на закриті траси, навіть якщо мапа пропонує такий маршрут. Частину даних про траси й витяги надають <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>.</p>
+    <h2>Групи друзів</h2>
+    <p>Діліться запрошеннями лише з тими, кому довіряєте. Усі учасники можуть запрошувати інших. Нові групи діють 24 години. Запрошення діє до години й втрачає чинність щойно завершується група. Вихід автора групи не припиняє її дію. Поширення локації добровільне. Поважайте приватність інших і не використовуйте Дею для переслідування чи стеження без згоди.</p>
+    <h2>Підписки й оплата</h2>
+    <p>У Деї можуть бути доступні тижневі й місячні підписки. Перед підтвердженням ви побачите ціну, строк і умови доступного вам пробного періоду. Право на пробну пропозицію визначається за правилами Apple. Apple обробляє платежі. Підписка поновлюється автоматично, якщо її не скасувати до завершення поточного періоду.</p>
+    <p>Керуйте підпискою в налаштуваннях облікового запису Apple. Якщо не хочете продовжувати пробну підписку, скасуйте її принаймні за 24 години до завершення пробного періоду. Видалення застосунку не скасовує підписку. Оплата, скасування й повернення коштів регулюються умовами Apple та чинним законодавством. <a href="https://support.apple.com/uk-ua/118428">Як скасувати підписку</a></p>
+    <h2>Відповідальність і зв’язок</h2>
+    <p>Розробник не керує витягами, трасами чи закладами та не відповідає за їхню роботу, стан або дії третіх осіб у межах, дозволених законом. Обмеження відповідальності за використання інформації Деї діють лише в дозволених законом межах і не обмежують гарантованих прав споживачів. Запитання щодо застосунку надсилайте на <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>.</p>
+    <footer><a href="../privacy/#uk">Приватність</a><a href="../security/#uk">Безпека</a><a href="../terms/#uk" aria-current="page">Умови</a></footer>
+  </article>
+  <article id="pl" lang="pl">
+    <nav><a href="../privacy/#pl">Prywatność</a><a href="../security/#pl">Bezpieczeństwo</a><a href="../terms/#pl" aria-current="page">Regulamin</a></nav>
+    <h1>Regulamin</h1>
+    <time datetime="2026-12-26">Aktualizacja 26 grudnia 2026 r.</time>
+    <p>Deya pomaga planować trasy, znajdować wyciągi i sprawdzać, gdzie są znajomi na stoku. Dostępne funkcje i zakres mapy zależą od ośrodka i wersji aplikacji. Obowiązuje <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">standardowa umowa licencyjna Apple (EULA)</a>.</p>
+    <h2>Mapa, trasy i dostępność wyciągów</h2>
+    <p>Mapa, oznaczenia miejsc i proponowane trasy mają charakter informacyjny. Dane mogą być niepełne, niedokładne lub nieaktualne. Samo oznaczenie wyciągu lub trasy na mapie nie oznacza, że można z nich korzystać. Nawet jeśli widzisz status, zmiany mogą pojawić się z opóźnieniem.</p>
+    <p>W przypadku Bukowela Deya regularnie pobiera dane z ośrodka. Na mapach ośrodków Szczyrk, Zieleniec i Białka Tatrzańska, jeśli są dostępne w twojej wersji aplikacji, statusy nie aktualizują się jeszcze automatycznie. Sprawdź informacje na stronach ośrodków — <a href="https://bukovel.com/status">Bukovel</a>, <a href="https://www.szczyrkowski.pl/resort/mapa-trasy-i-koleje">Szczyrk</a>, <a href="https://zieleniec.pl/zima/aktualne-warunki">Zieleniec</a>, <a href="https://bialkatatrzanska.pl/apps/map/">Białka Tatrzańska</a>.</p>
+    <p>Na stoku stosuj się do oznaczeń, komunikatów i poleceń obsługi. Weź pod uwagę pogodę, widoczność, warunki śniegowe i własne umiejętności. Nie wjeżdżaj na zamkniętą trasę, nawet jeśli aplikacja proponuje taki zjazd. Część danych o trasach i wyciągach pochodzi z <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>.</p>
+    <h2>Grupy znajomych</h2>
+    <p>Zapraszaj tylko osoby, którym ufasz. Każdy w grupie może zaprosić kolejne osoby. Nowe grupy działają przez 24 godziny. Link jest ważny przez godzinę lub krócej, jeśli grupa wygaśnie wcześniej. Gdy osoba, która założyła grupę, z niej wychodzi, grupa nadal działa. Udostępnianie lokalizacji jest dobrowolne. Szanuj prywatność innych. Nie używaj aplikacji do nękania ani śledzenia bez zgody.</p>
+    <h2>Subskrypcje i płatności</h2>
+    <p>Deya może oferować subskrypcje tygodniowe i miesięczne. Przed potwierdzeniem zakupu zobaczysz cenę, czas trwania i warunki dostępnego okresu próbnego. O dostępności oferty próbnej decydują zasady Apple. Płatności obsługuje Apple. Subskrypcja odnawia się automatycznie, jeśli nie anulujesz jej przed końcem bieżącego okresu.</p>
+    <p>Subskrypcją zarządzasz w ustawieniach konta Apple. Jeśli nie chcesz jej przedłużać po okresie próbnym, anuluj ją co najmniej 24 godziny przed jego końcem. Usunięcie aplikacji nie anuluje subskrypcji. Do płatności, anulowania i zwrotów mają zastosowanie warunki Apple i obowiązujące prawo. <a href="https://support.apple.com/pl-pl/118428">Jak anulować subskrypcję</a></p>
+    <h2>Odpowiedzialność i kontakt</h2>
+    <p>Twórca aplikacji nie zarządza wyciągami, trasami ani lokalami. W zakresie dozwolonym przez prawo nie odpowiada za ich działanie, stan ani działania osób trzecich. Ograniczenia odpowiedzialności za korzystanie z informacji w aplikacji obowiązują tylko w granicach prawa i nie naruszają ustawowych praw konsumenta. Pytania możesz wysłać na <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>.</p>
+    <footer><a href="../privacy/#pl">Prywatność</a><a href="../security/#pl">Bezpieczeństwo</a><a href="../terms/#pl" aria-current="page">Regulamin</a></footer>
+  </article>
+  <article id="en" lang="en">
+    <nav><a href="../privacy/#en">Privacy</a><a href="../security/#en">Security</a><a href="../terms/#en" aria-current="page">Terms</a></nav>
+    <h1>Terms of use</h1>
+    <time datetime="2026-12-26">Updated December 26, 2026</time>
+    <p>Deya helps you plan routes, find lifts and see friends on the slopes. Features and coverage vary by resort and app version. The app is covered by <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s standard license agreement (EULA)</a>.</p>
+    <h2>Maps, routes and lift status</h2>
+    <p>Maps, places and suggested routes are for guidance. Data may be incomplete, inaccurate or outdated. A lift or run appearing on the map does not mean it is open. Even when a status is shown, changes on the slopes can take time to appear.</p>
+    <p>Deya periodically requests status data from Bukovel. Where the Szczyrk, Zieleniec and Białka Tatrzańska maps are available, they currently have no automatic status updates in Deya. Check the resort websites — <a href="https://bukovel.com/status">Bukovel</a>, <a href="https://www.szczyrkowski.pl/resort/mapa-trasy-i-koleje">Szczyrk</a>, <a href="https://zieleniec.pl/zima/aktualne-warunki">Zieleniec</a>, <a href="https://bialkatatrzanska.pl/apps/map/">Białka Tatrzańska</a>.</p>
+    <p>Follow signs, notices and staff instructions on site. Consider weather, visibility, snow conditions and your ability. Stay off closed runs even if a suggested route includes them. Some ski run and lift data comes from <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>.</p>
+    <h2>Friends groups</h2>
+    <p>Invite only people you trust. All members can invite others. New groups last 24 hours. New links last up to one hour within that period. A group continues if its creator leaves. Sharing location is optional. Respect others’ privacy and do not use Deya for harassment or tracking without consent.</p>
+    <h2>Subscriptions and payments</h2>
+    <p>Deya may offer weekly and monthly subscriptions. You will see the price, duration and any trial terms before confirming a purchase. Apple’s rules determine trial eligibility. Apple handles payments. Subscriptions renew automatically unless cancelled before the current period ends.</p>
+    <p>Manage your subscription in Apple Account settings. To avoid renewal after a trial, cancel at least 24 hours before the trial ends. Deleting the app does not cancel the subscription. Apple’s terms and applicable law govern payments, cancellations and refunds. <a href="https://support.apple.com/en-us/118428">How to cancel a subscription</a></p>
+    <h2>Liability and contact</h2>
+    <p>The developer does not operate the lifts, runs or venues and, to the extent permitted by law, is not responsible for their operation, condition or third-party actions. Any limits on liability for using information from Deya apply only as permitted by law and do not restrict statutory consumer rights. Send questions about Deya to <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>.</p>
+    <footer><a href="../privacy/#en">Privacy</a><a href="../security/#en">Security</a><a href="../terms/#en" aria-current="page">Terms</a></footer>
+  </article>
+</main>
+<script>
+function selectLanguage(){
+  const options = ['uk','pl','en'];
+  const requested = location.hash.slice(1);
+  const preferred = (navigator.languages || [navigator.language]).map(l => l.split('-')[0]);
+  const language = options.includes(requested) ? requested : preferred.find(l => options.includes(l)) || 'uk';
+  document.documentElement.lang = language;
+  for(const section of document.querySelectorAll('article')) section.hidden = section.lang !== language;
+  for(const a of document.querySelectorAll('header a')) {
+    if(a.lang === language) a.setAttribute('aria-current','true');
+    else a.removeAttribute('aria-current');
+  }
+  document.querySelector('.brand span').textContent = language === 'uk' ? 'Дея' : 'Deya';
+  document.title = document.getElementById(language).querySelector('h1').textContent + ' — ' + document.querySelector('.brand span').textContent;
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',selectLanguage);
+selectLanguage();
+</script>
+</body>
+</html>

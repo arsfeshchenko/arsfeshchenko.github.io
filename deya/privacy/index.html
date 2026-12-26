@@ -3,36 +3,138 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
   <title>Політика конфіденційності — Дея</title>
-  <style>body{font-family:system-ui,-apple-system,sans-serif;line-height:1.65;color:#172d42;background:#f2f7fc;margin:0}main{max-width:720px;margin:6vh auto;padding:32px;background:white;border-radius:20px}h1,h2{line-height:1.2}a{color:#116ac4}@media(max-width:760px){main{margin:0;border-radius:0;min-height:100vh;padding:28px 22px;box-sizing:border-box}}</style>
+  <style>
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--bg:#eff5fb;--ink:#122942;--body:#2c445b;--quiet:#52687d;--link:#065dac;--sheet:white;--line:#d9e4ee;--tint:#e3f1ff}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.62 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+main{max-width:770px;margin:0 auto;padding:26px 18px 52px}
+header,nav,footer,.brand,.langs{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header{justify-content:space-between;margin:0 4px 20px}
+.brand{font-size:24px;font-weight:750;color:var(--ink);letter-spacing:-.6px}
+svg{width:36px;height:36px}
+.langs{font-size:14px;gap:2px}
+a{color:var(--link);text-underline-offset:3px;overflow-wrap:anywhere}
+header a,nav a,footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none;padding:0 11px;border-radius:16px}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid #408fed;outline-offset:2px}
+header [aria-current]{background:var(--sheet);color:var(--ink)}
+article{scroll-margin-top:140px;background:var(--sheet);border:1px solid var(--line);border-radius:26px;padding:26px 42px 18px}
+nav,footer{font-size:15px;gap:2px}
+nav{border-bottom:1px solid var(--line);padding:0 0 18px}
+nav [aria-current]{background:var(--tint)}
+h1,h2{color:var(--ink);line-height:1.16;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(1.7rem,4.8vw,2.55rem);margin:30px 0 10px;overflow-wrap:anywhere}
+h2{font-size:1.36rem;margin:32px 0 10px}
+time{display:block;color:var(--quiet);font-size:14px}
+p{margin:12px 0 18px}
+time+p{font-size:1.08em;color:var(--ink);margin-top:22px}
+footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
+@media(max-width:540px){main{padding:14px 10px 28px}header{gap:3px;margin-bottom:12px}.brand{font-size:20px;gap:6px}svg{width:30px;height:30px}article{padding:15px 18px 12px;border-radius:21px}nav,footer{font-size:14px;justify-content:space-between;gap:0}nav a,footer a,header a{padding:0 6px}.langs{font-size:13px}nav{padding-bottom:12px}h1{margin-top:23px}body{font-size:16px}}
+@media(prefers-color-scheme:dark){:root{--bg:#10151c;--ink:#f4f8fc;--body:#d6e1ec;--quiet:#a5b7cb;--link:#8bc6ff;--sheet:#1b2430;--line:#324358;--tint:#233f5b}}
+  </style>
 </head>
-<body><main>
-  <h1>Політика конфіденційності</h1>
-  <p>Оновлено 22 грудня 2026 року</p>
-  <p>Ця політика описує обробку даних у застосунку Дея, який допомагає орієнтуватися на карті Буковеля. Із запитаннями звертайтеся на <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>.</p>
-  <h2>Місцезнаходження</h2>
-  <p>З вашого дозволу застосунок використовує місцезнаходження пристрою, щоб показати вашу позицію на карті та допомогти вибрати початок маршруту. Дозвіл можна змінити в налаштуваннях iOS. Застосунок використовує Mapbox для відображення карти. Дані обробляються відповідно до <a href="https://www.mapbox.com/legal/privacy">політики конфіденційності Mapbox</a>.</p>
-  <p>Якщо ви ввімкнете поширення геопозиції в групі друзів, Дея надсилатиме останню геопозицію та час її оновлення до Firebase, зокрема у фоновому режимі. Ці дані доступні учасникам вашої групи. Ви можете вимкнути поширення чи вийти з групи будь-коли. Нові групи діють 24 години від створення. Групи зі старих версій зберігають свій початковий термін дії.</p>
-  <p>Ім’я та колір аватара зберігаються у Firebase для показу учасникам групи. Ім’я також з’являється в попередньому перегляді запрошення. Новим посиланням може скористатися кожен, хто його отримав, протягом години або до завершення групи, якщо це станеться раніше. Коли ви приєднуєтеся до групи, інші її учасники, які дозволили сповіщення, можуть отримати повідомлення з вашим ім’ям. Геопозиція до повідомлення не додається. Сервіси обміну повідомленнями можуть зберегти попередній перегляд після завершення дії групи.</p>
-  <h2>Профіль і сповіщення</h2>
-  <p>Firebase створює анонімний ідентифікатор, з яким пов’язані дані про встановлення застосунку, участь у групах і надіслані відгуки. Якщо у вашому профілі з попередньої версії є фото, його можуть бачити учасники групи. Видалити фото можна в налаштуваннях профілю.</p>
-  <p>Для роботи сповіщень у Firebase зберігаються стан дозволу та, якщо сповіщення дозволені, токен пристрою. Дозвіл можна змінити в налаштуваннях iOS. Коли застосунок отримує інформацію про вимкнення сповіщень, він надсилає запит на видалення токена із запису пристрою.</p>
-  <h2>Відгуки</h2>
-  <p>Якщо ви надсилаєте відгук через застосунок, його текст, ідентифікатор, час і стан надсилання записуються у Firebase. Текст передається розробнику електронною поштою для опрацювання звернення.</p>
-  <h2>Аналітика</h2>
-  <p>Щоб розуміти, як користуються застосунком, Дея зберігає у Firebase версії iOS і застосунку, номер збірки, мовні налаштування, часовий пояс, час створення запису та останньої активності. Сервіси Firebase і Mapbox також можуть обробляти ідентифікатори, дані про взаємодію із застосунком, швидкодію та інші діагностичні дані. За наявності дозволу Mapbox може обробляти точну або приблизну геопозицію для роботи карти й аналітики.</p>
-  <p>У релізній версії застосунок використовує Google Analytics for Firebase для аналізу використання та покращення роботи. Сервіс може отримувати інформацію про пристрій, використання застосунку та ідентифікатори застосунку. Докладніше про обробку даних Google можна дізнатися в <a href="https://policies.google.com/privacy">політиці конфіденційності Google</a>.</p>
-  <h2>Покупки та підписки</h2>
-  <p>Покупки й підписки обробляє Apple через App Store. Застосунок отримує від Apple інформацію, необхідну для перевірки доступу до підписки. Платіжні реквізити обробляє Apple. Докладніше дивіться в <a href="https://www.apple.com/legal/privacy/">політиці конфіденційності Apple</a>.</p>
-  <h2>Дані на пристрої та мережеві запити</h2>
-  <p>Застосунок зберігає деякі налаштування та службові дані на пристрої. Для відображення карти та отримання інформації про стан витягів застосунок надсилає запити відповідним сервісам. Такі запити можуть містити технічні дані, зокрема IP-адресу.</p>
-  <h2>Ваші запити</h2>
-  <p>Щоб поставити запитання щодо ваших даних або звернутися із запитом про доступ чи видалення, напишіть на <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>. Доступні вам права залежать від застосовного законодавства. Звернення щодо даних, які самостійно обробляють Apple, Google або Mapbox, також можна надсилати безпосередньо цим компаніям.</p>
-  <h2>Зміни</h2>
-  <p>Ми можемо оновлювати цю політику. Актуальна версія та дата оновлення публікуються на цій сторінці.</p>
-  <hr>
-  <h2 lang="en">Privacy Policy</h2>
-  <div lang="en"><p>Updated December 22, 2026. Deya uses your device location with your permission to show your position and help select a route starting point. You can change location permission in iOS settings. The app uses Mapbox to display maps, Google Analytics for Firebase in release builds to understand app usage, and Apple to process purchases and verify subscriptions. These providers may process technical information under their own privacy policies, linked above. The app stores some settings and operational data on your device and makes network requests for maps and lift information.</p><p>If you enable sharing, Deya sends your latest location and update time to Firebase for your group, including in the background. You can stop sharing or leave at any time. New groups last 24 hours. Older groups keep their original expiry. Firebase stores your display name and avatar color for group members. Your name appears in the invitation preview, which messaging services may cache after expiry. New invitation links work for up to one hour and expire when the group ends. Anyone with the full link can join during that time. Members who enabled notifications may receive your name when you join. A profile photo saved in an earlier version may be shared with your group and can be removed in settings.</p>
-  <p>Firebase assigns an anonymous user ID to associate your installation, group membership and feedback. Deya records notification permission and, when enabled, a device token for delivery. When the app detects that notifications have been disabled, it requests removal of the stored token. Feedback you send is stored with its submission ID, time and delivery status in Firebase and forwarded to the developer by email.</p>
-  <p>For usage analysis, Deya records system and app versions, build number, language preferences, time zone and first and latest activity times. Firebase and Mapbox may process identifiers, app interactions, performance and diagnostic data. With permission, Mapbox may use precise or approximate location for map functionality and analytics.</p><p>For privacy questions or requests to access or delete data, contact <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>. Your rights depend on applicable law. You may also contact Apple, Google, or Mapbox about data they independently process. Updates will appear on this page.</p></div>
-</main></body></html>
+<body>
+<main>
+  <header>
+    <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="13" fill="#096fcf"/><path d="M5 29 15 12l4 7 5-10 11 20H5Z" fill="#fff"/><path d="M13 29c12-6 4-7 14-10-5 4 3 6-5 10" fill="#5ab6ff"/></svg><span>Дея</span></div>
+    <div class="langs"><a lang="uk" hreflang="uk" href="#uk">Українська</a><a lang="pl" hreflang="pl" href="#pl">Polski</a><a lang="en" hreflang="en" href="#en">English</a></div>
+  </header>
+  <article id="uk" lang="uk">
+    <nav><a href="../privacy/#uk" aria-current="page">Приватність</a><a href="../security/#uk">Безпека</a><a href="../terms/#uk">Умови</a></nav>
+    <h1>Політика конфіденційності</h1>
+    <time datetime="2026-12-26">Оновлено 26 грудня 2026 року</time>
+    <p>Дея допомагає орієнтуватися на схилах. Ви можете переглядати мапу, не показуючи друзям, де ви. За обробку даних у застосунку відповідає розробник Arsenii Feshchenko. Зв’язок — <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>.</p>
+    <h2>Мапа й геолокація</h2>
+    <p>З вашого дозволу Дея використовує геолокацію iPhone, щоб показати вас на мапі й запропонувати початок маршруту. Перед створенням запрошення застосунок перевіряє цей дозвіл. Сам дозвіл не вмикає поширення локації в групі. Змінити його можна в параметрах iOS.</p>
+    <p>Мапу надає Mapbox. Залежно від дозволів і налаштувань Mapbox може обробляти точну або приблизну локацію, ідентифікатори, дані про пристрій і використання мапи для її роботи й аналітики. Запити до картографічних сервісів і сайтів курортів можуть передавати IP-адресу. Вибір курорту, якщо він доступний у вашій версії, зберігається на пристрої.</p>
+    <h2>Що бачать друзі</h2>
+    <p>Коли ви вмикаєте поширення, Дея надсилає до Google Firebase останні координати й час їх визначення та оновлення. Це може відбуватися у фоні й із заблокованим екраном. Нова точка замінює попередню в записі учасника. На мапі вашу локацію можуть бачити учасники активної групи, зокрема ті, хто приєднається пізніше.</p>
+    <p>Вимкніть поширення в розділі «Друзі», щоб зупинити оновлення й надіслати запит на видалення точки. Вихід із групи також надсилає запит на видалення запису учасника. Без мережі зміни на сервері можуть затриматися. Через 10 хвилин без оновлень Дея приховує позначку на мапі. Це окремий механізм від видалення запису з сервера.</p>
+    <h2>Профіль, запрошення і сповіщення</h2>
+    <p>Дея зберігає профіль на пристрої. У групі Firebase зберігає ваше ім’я, колір аватара, стан поширення й фото, якщо воно залишилося з попередньої версії. Учасники бачать ваш профіль. Фото можна видалити в налаштуваннях. Учасники, які дозволили сповіщення, можуть отримати повідомлення про ваш вступ із вашим ім’ям, без координат.</p>
+    <p>У попередньому перегляді запрошення видно ім’я того, хто ним поділився. Кожен, хто має повне чинне посилання, може приєднатися. Нове посилання діє до години й припиняє діяти раніше, якщо група завершилася або відправник вийшов. Firebase обробляє ідентифікатори запрошення, групи й учасників та час приєднання для перевірки доступу і сповіщень. Месенджери можуть зберігати прев’ю довше.</p>
+    <p>Для доставки через Firebase Cloud Messaging та Apple ми зберігаємо у Firebase стан дозволу на сповіщення та, за наявності дозволу, токен пристрою. Коли Дея виявляє, що ви вимкнули сповіщення в iOS, вона просить видалити токен із запису пристрою.</p>
+    <h2>Дані встановлення, аналітика й відгуки</h2>
+    <p>Firebase Authentication автоматично створює ідентифікатор без реєстрації за електронною поштою. Він пов’язує встановлення, участь у групах, налаштування сповіщень і відгуки. Для аналізу використання ми записуємо у Firebase версії iOS і застосунку, номер збірки, мовні налаштування, часовий пояс, час створення запису й останньої активності.</p>
+    <p>У версії з App Store Google Analytics for Firebase реєструє взаємодію із застосунком, наприклад зміну режиму мапи. Firebase та Mapbox можуть обробляти ідентифікатори, дані про пристрій, швидкодію і діагностику. Якщо ви надсилаєте відгук, Firebase зберігає текст, ідентифікатор, час і стан надсилання. Текст надходить розробнику електронною поштою.</p>
+    <h2>Покупки й сторонні сервіси</h2>
+    <p>Apple обробляє платежі й надає Деї інформацію для перевірки підписки. Ці сторінки розміщено на GitHub Pages, де GitHub реєструє IP-адреси для безпеки. Сервіси можуть обробляти дані за межами вашої країни, зокрема у США. Докладніше про обробку й захист даних у постачальників — <a href="https://policies.google.com/privacy">Google</a>, <a href="https://firebase.google.com/support/privacy">Firebase</a>, <a href="https://www.mapbox.com/legal/privacy">Mapbox</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
+    <h2>Зберігання і ваші права</h2>
+    <p>Нові групи діють 24 години від створення. Раніше створені групи зберігають початковий строк. Після завершення групи учасники втрачають доступ до її даних через сервіс. Записи груп, учасників, запрошень і приєднань мають строк дії. Фактичне видалення з Firebase може відбутися пізніше. Дані встановлення, відгуки, аналітика й листування мають окремі строки зберігання і можуть залишатися після завершення групи.</p>
+    <p>Щоб запитати про зберігання чи передачу даних, отримати копію, виправити або видалити дані, напишіть на <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>. Залежно від законодавства ви також можете відкликати згоду, заперечити проти обробки, вимагати її обмеження чи перенесення даних і звернутися до органу захисту даних. Зміни політики публікуємо тут із датою оновлення.</p>
+    <footer><a href="../privacy/#uk" aria-current="page">Приватність</a><a href="../security/#uk">Безпека</a><a href="../terms/#uk">Умови</a></footer>
+  </article>
+  <article id="pl" lang="pl">
+    <nav><a href="../privacy/#pl" aria-current="page">Prywatność</a><a href="../security/#pl">Bezpieczeństwo</a><a href="../terms/#pl">Regulamin</a></nav>
+    <h1>Polityka prywatności</h1>
+    <time datetime="2026-12-26">Aktualizacja 26 grudnia 2026 r.</time>
+    <p>Deya pomaga poruszać się po stokach. Możesz korzystać z mapy bez udostępniania lokalizacji znajomym. Administratorem danych w aplikacji jest jej twórca, Arsenii Feshchenko. Kontakt — <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>.</p>
+    <h2>Mapa i lokalizacja</h2>
+    <p>Za twoją zgodą Deya korzysta z lokalizacji iPhone’a, żeby pokazać, gdzie jesteś, i zaproponować punkt startowy trasy. Przed utworzeniem zaproszenia aplikacja sprawdza, czy ma dostęp do lokalizacji. Sama zgoda nie udostępnia jej grupie. Uprawnienia możesz zmienić w ustawieniach iOS.</p>
+    <p>Mapę dostarcza Mapbox. W zależności od uprawnień i ustawień Mapbox może przetwarzać dokładną lub przybliżoną lokalizację, identyfikatory oraz informacje o urządzeniu i korzystaniu z mapy, aby ją wyświetlać i analizować jej działanie. Serwisy mapowe i strony ośrodków mogą otrzymać twój adres IP. Jeśli twoja wersja aplikacji pozwala wybrać ośrodek, wybór jest zapisywany na urządzeniu.</p>
+    <h2>Co widzą znajomi</h2>
+    <p>Gdy włączysz udostępnianie, Deya wysyła do Google Firebase ostatnie współrzędne oraz czas pomiaru i aktualizacji. Może to robić także w tle i przy zablokowanym ekranie. Nowa lokalizacja zastępuje poprzednią w twoim wpisie w grupie. Na mapie widzą ją osoby z aktywnej grupy, także te, które dołączą później.</p>
+    <p>Wyłącz udostępnianie w sekcji „Znajomi”, żeby zatrzymać aktualizacje i wysłać żądanie usunięcia lokalizacji. Gdy wychodzisz z grupy, aplikacja prosi też o usunięcie twojego wpisu z grupy. Bez internetu zmiany na serwerze mogą się opóźnić. Po 10 minutach bez aktualizacji znacznik znika z mapy. Samo ukrycie znacznika nie usuwa danych z serwera.</p>
+    <h2>Profil, zaproszenia i powiadomienia</h2>
+    <p>Deya zapisuje profil na urządzeniu. Gdy należysz do grupy, Firebase przechowuje twoje imię, kolor awatara, ustawienie udostępniania i ewentualne zdjęcie ze starszej wersji aplikacji. Osoby w grupie widzą twój profil. Zdjęcie możesz usunąć w ustawieniach. Osoby, które włączyły powiadomienia, mogą dostać wiadomość o twoim dołączeniu z twoim imieniem, bez współrzędnych.</p>
+    <p>W podglądzie zaproszenia widać imię osoby, która je wysłała. Każdy, kto ma pełny i ważny link, może dołączyć. Nowy link działa maksymalnie przez godzinę. Wygasa wcześniej, gdy grupa przestaje być aktywna lub osoba zapraszająca z niej wychodzi. Firebase przetwarza identyfikatory zaproszenia, grupy i uczestników oraz czas dołączenia, żeby sprawdzić dostęp i wysłać powiadomienia. Komunikatory mogą przechowywać podgląd dłużej.</p>
+    <p>Do wysyłania powiadomień przez Firebase Cloud Messaging i Apple zapisujemy w Firebase stan uprawnień oraz, za zgodą na powiadomienia, token urządzenia. Gdy Deya wykryje wyłączenie powiadomień w iOS, wysyła żądanie usunięcia tokenu z wpisu urządzenia.</p>
+    <h2>Dane instalacji, analityka i opinie</h2>
+    <p>Firebase Authentication automatycznie nadaje identyfikator bez rejestracji przez e-mail. Łączy on instalację aplikacji z członkostwem w grupach, ustawieniami powiadomień i opiniami. Żeby zrozumieć, jak działa aplikacja, zapisujemy w Firebase wersje iOS i aplikacji, numer kompilacji, ustawienia języka, strefę czasową oraz czas utworzenia wpisu i ostatniej aktywności.</p>
+    <p>W wersji z App Store Google Analytics for Firebase rejestruje korzystanie z aplikacji, np. zmianę widoku mapy. Firebase i Mapbox mogą przetwarzać identyfikatory, dane urządzenia oraz informacje o wydajności i diagnostyce. Gdy wysyłasz opinię, Firebase zapisuje jej treść, identyfikator, czas i stan wysyłki. Treść trafia do twórcy aplikacji e-mailem.</p>
+    <h2>Zakupy i usługi zewnętrzne</h2>
+    <p>Apple obsługuje płatności i przekazuje aplikacji informacje potrzebne do sprawdzenia subskrypcji. Te strony działają na GitHub Pages. GitHub rejestruje adresy IP ze względów bezpieczeństwa. Usługodawcy mogą przetwarzać dane poza twoim krajem, w tym w USA. Więcej informacji o przetwarzaniu i ochronie danych znajdziesz w dokumentach dostawców — <a href="https://policies.google.com/privacy">Google</a>, <a href="https://firebase.google.com/support/privacy">Firebase</a>, <a href="https://www.mapbox.com/legal/privacy">Mapbox</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
+    <h2>Przechowywanie danych i twoje prawa</h2>
+    <p>Nowe grupy działają przez 24 godziny od utworzenia. Starsze zachowują pierwotny termin ważności. Gdy grupa wygasa, jej członkowie tracą dostęp do jej danych w usłudze. Wpisy dotyczące grup, członkostwa, zaproszeń i dołączeń mają termin ważności. Usunięcie ich z Firebase może nastąpić później. Dane instalacji, opinie, analityka i korespondencja podlegają odrębnym zasadom przechowywania i mogą pozostać po wygaśnięciu grupy.</p>
+    <p>Jeśli chcesz zapytać o przechowywanie lub przekazywanie danych, uzyskać kopię, poprawić albo usunąć dane, napisz na <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>. W zależności od obowiązujących przepisów możesz też wycofać zgodę, wnieść sprzeciw, zażądać ograniczenia przetwarzania lub przeniesienia danych i złożyć skargę do organu nadzorczego. Zmiany publikujemy tutaj wraz z datą aktualizacji.</p>
+    <footer><a href="../privacy/#pl" aria-current="page">Prywatność</a><a href="../security/#pl">Bezpieczeństwo</a><a href="../terms/#pl">Regulamin</a></footer>
+  </article>
+  <article id="en" lang="en">
+    <nav><a href="../privacy/#en" aria-current="page">Privacy</a><a href="../security/#en">Security</a><a href="../terms/#en">Terms</a></nav>
+    <h1>Privacy policy</h1>
+    <time datetime="2026-12-26">Updated December 26, 2026</time>
+    <p>Deya helps you find your way around ski areas. You can browse the map without sharing your location with friends. The developer, Arsenii Feshchenko, is responsible for processing personal data in Deya. Contact <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>.</p>
+    <h2>Maps and location</h2>
+    <p>With your permission, Deya uses your iPhone’s location to show where you are and suggest a route starting point. The app checks this permission before creating an invitation. Granting access alone does not share your location with the group. You can change it in iOS Settings.</p>
+    <p>Mapbox provides the map. Depending on permissions and settings, Mapbox may process precise or approximate location, identifiers, device information and map usage for mapping and analytics. Map services and resort websites may receive your IP address. Where resort selection is available, your choice is saved on your device.</p>
+    <h2>What friends can see</h2>
+    <p>When you turn on sharing, Deya sends your latest coordinates, measurement time and update time to Google Firebase. This can continue in the background and while your screen is locked. Each new point replaces the previous one in your membership record. Members of the active group, including those who join later, can see your location on the map.</p>
+    <p>Turn off sharing in Friends to stop updates and request removal of the location. Leaving also requests deletion of your membership record. If you are offline, server changes may be delayed. Deya hides the marker after 10 minutes without an update. Hiding a marker does not itself delete the server record.</p>
+    <h2>Profile, invitations and notifications</h2>
+    <p>Deya saves your profile on your device. For group membership, Firebase stores your display name, avatar color, sharing setting and any photo retained from an earlier version. Members can see your profile. You can remove the photo in Settings. Members who allow notifications may receive a join alert with your name and no coordinates.</p>
+    <p>The invitation preview shows the sender’s name. Anyone with the complete, valid link can join. New links last up to one hour and expire sooner if the group ends or the sender leaves. Firebase processes invitation, group and member IDs and the time of joining to check access and send notifications. Messaging services can retain cached previews for longer.</p>
+    <p>For delivery through Firebase Cloud Messaging and Apple, Firebase stores the notification permission status and, when allowed, a device token. When Deya detects that you disabled notifications in iOS, it requests removal of the token from the device record.</p>
+    <h2>Installation data, analytics and feedback</h2>
+    <p>Firebase Authentication assigns an ID without requiring email registration. It links the installation with group membership, notification settings and feedback. To understand app usage, we record iOS and app versions, build number, language preferences, time zone, record creation time and latest activity in Firebase.</p>
+    <p>In the App Store version, Google Analytics for Firebase records interactions such as switching map views. Firebase and Mapbox may process identifiers, device information, performance and diagnostic data. If you send feedback, Firebase stores the text, submission ID, time and delivery status. The text is forwarded to the developer by email.</p>
+    <h2>Purchases and service providers</h2>
+    <p>Apple processes payments and provides Deya with information to verify subscriptions. These pages are hosted on GitHub Pages, where GitHub logs IP addresses for security. Providers may process data outside your country, including in the US. Read about processing and safeguards at <a href="https://policies.google.com/privacy">Google</a>, <a href="https://firebase.google.com/support/privacy">Firebase</a>, <a href="https://www.mapbox.com/legal/privacy">Mapbox</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
+    <h2>Retention and your rights</h2>
+    <p>New groups last 24 hours from creation. Older groups keep their original expiry. When a group expires, members lose access to its data through the service. Group, membership, invitation and join records have an expiry time. Deletion from Firebase may occur later. Installation data, feedback, analytics and emails have separate retention periods and can outlast a group.</p>
+    <p>Email <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a> to ask about retention or transfers, request a copy, correct your information or request deletion. Depending on applicable law, you may also withdraw consent, object to processing, request restriction or portability, and complain to a data protection authority. We publish changes here with the revision date.</p>
+    <footer><a href="../privacy/#en" aria-current="page">Privacy</a><a href="../security/#en">Security</a><a href="../terms/#en">Terms</a></footer>
+  </article>
+</main>
+<script>
+function selectLanguage(){
+  const options = ['uk','pl','en'];
+  const requested = location.hash.slice(1);
+  const preferred = (navigator.languages || [navigator.language]).map(l => l.split('-')[0]);
+  const language = options.includes(requested) ? requested : preferred.find(l => options.includes(l)) || 'uk';
+  document.documentElement.lang = language;
+  for(const section of document.querySelectorAll('article')) section.hidden = section.lang !== language;
+  for(const a of document.querySelectorAll('header a')) {
+    if(a.lang === language) a.setAttribute('aria-current','true');
+    else a.removeAttribute('aria-current');
+  }
+  document.querySelector('.brand span').textContent = language === 'uk' ? 'Дея' : 'Deya';
+  document.title = document.getElementById(language).querySelector('h1').textContent + ' — ' + document.querySelector('.brand span').textContent;
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',selectLanguage);
+selectLanguage();
+</script>
+</body>
+</html>
