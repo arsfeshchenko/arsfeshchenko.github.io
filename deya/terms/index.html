@@ -32,6 +32,18 @@ p{margin:12px 0 18px}
 time+p{font-size:1.08em;color:var(--ink);margin-top:22px}
 footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
 @media(max-width:540px){main{padding:14px 10px 28px}header{gap:3px;margin-bottom:12px}.brand{font-size:20px;gap:6px}svg{width:30px;height:30px}article{padding:15px 18px 12px;border-radius:21px}nav,footer{font-size:14px;justify-content:space-between;gap:0}nav a,footer a,header a{padding:0 6px}.langs{font-size:13px}nav{padding-bottom:12px}h1{margin-top:23px}body{font-size:16px}}
+@media(max-width:540px){
+  .langs{width:100%;justify-content:space-between}
+  .langs a{padding:0 4px}
+  h1,h2{hyphens:auto;overflow-wrap:anywhere}
+  h1:lang(de){font-size:clamp(1.375rem,7.1vw,1.7rem)}
+}
+@media(max-width:360px){
+  .langs{gap:0;font-size:12px}
+  .langs a{padding:0 2px}
+  nav:lang(de),footer:lang(de){font-size:13px}
+  nav:lang(de) a,footer:lang(de) a{padding:0 4px}
+}
 @media(prefers-color-scheme:dark){:root{--bg:#10151c;--ink:#f4f8fc;--body:#d6e1ec;--quiet:#a5b7cb;--link:#8bc6ff;--sheet:#1b2430;--line:#324358;--tint:#233f5b}}
   </style>
 </head>
@@ -39,7 +51,7 @@ footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
 <main>
   <header>
     <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="13" fill="#096fcf"/><path d="M5 29 15 12l4 7 5-10 11 20H5Z" fill="#fff"/><path d="M13 29c12-6 4-7 14-10-5 4 3 6-5 10" fill="#5ab6ff"/></svg><span>Дея</span></div>
-    <div class="langs"><a lang="uk" hreflang="uk" href="#uk">Українська</a><a lang="pl" hreflang="pl" href="#pl">Polski</a><a lang="en" hreflang="en" href="#en">English</a></div>
+    <div class="langs"><a lang="uk" hreflang="uk" href="#uk">Українська</a><a lang="pl" hreflang="pl" href="#pl">Polski</a><a lang="en" hreflang="en" href="#en">English</a><a lang="de" hreflang="de" href="#de">Deutsch</a><a lang="it" hreflang="it" href="#it">Italiano</a></div>
   </header>
   <article id="uk" lang="uk">
     <nav><a href="../privacy/#uk">Приватність</a><a href="../security/#uk">Безпека</a><a href="../terms/#uk" aria-current="page">Умови</a></nav>
@@ -48,7 +60,7 @@ footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
     <p>Дея допомагає планувати маршрути, знаходити витяги й бачити друзів на схилах. Набір функцій і покриття залежать від курорту та версії застосунку. Для Деї діє <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">стандартна ліцензійна угода Apple (EULA)</a>.</p>
     <h2>Мапа, маршрути й статуси витягів</h2>
     <p>Мапа, позначки закладів і запропоновані маршрути мають довідковий характер. Дані можуть бути неповними, неточними або застарілими. Позначка витягу чи траси на мапі не означає, що вони відкриті. Навіть за наявності статусу зміни на схилі можуть відображатися із затримкою.</p>
-    <p>Для Буковеля Дея періодично запитує дані курорту. На мапах Szczyrk, Zieleniec і Białka Tatrzańska, якщо вони доступні у вашій версії, Дея наразі не оновлює статуси автоматично. Перевіряйте інформацію в операторів курортів — <a href="https://bukovel.com/status">Bukovel</a>, <a href="https://www.szczyrkowski.pl/resort/mapa-trasy-i-koleje">Szczyrk</a>, <a href="https://zieleniec.pl/zima/aktualne-warunki">Zieleniec</a>, <a href="https://bialkatatrzanska.pl/apps/map/">Białka Tatrzańska</a>.</p>
+    <p>Залежно від версії застосунку Дея періодично перевіряє статуси витягів і трас на сайті вибраного курорту. Дані можуть надходити із затримкою або охоплювати лише частину курорту. Якщо статус невідомий, маршрут може проходити через закриту ділянку. Перевіряйте інформацію в операторів курортів — <a href="https://bukovel.com/status">Bukovel</a>, <a href="https://www.szczyrkowski.pl/resort/mapa-trasy-i-koleje">Szczyrk</a>, <a href="https://zieleniec.pl/zima/aktualne-warunki">Zieleniec</a>, <a href="https://bialkatatrzanska.pl/apps/map/">Białka Tatrzańska</a>.</p>
     <p>На місці керуйтеся знаками, оголошеннями й вказівками персоналу. Враховуйте погоду, видимість, стан снігу та власні навички. Не виходьте на закриті траси, навіть якщо мапа пропонує такий маршрут. Частину даних про траси й витяги надають <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>.</p>
     <h2>Групи друзів</h2>
     <p>Діліться запрошеннями лише з тими, кому довіряєте. Усі учасники можуть запрошувати інших. Нові групи діють 24 години. Запрошення діє до години й втрачає чинність щойно завершується група. Вихід автора групи не припиняє її дію. Поширення локації добровільне. Поважайте приватність інших і не використовуйте Дею для переслідування чи стеження без згоди.</p>
@@ -66,7 +78,7 @@ footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
     <p>Deya pomaga planować trasy, znajdować wyciągi i sprawdzać, gdzie są znajomi na stoku. Dostępne funkcje i zakres mapy zależą od ośrodka i wersji aplikacji. Obowiązuje <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">standardowa umowa licencyjna Apple (EULA)</a>.</p>
     <h2>Mapa, trasy i dostępność wyciągów</h2>
     <p>Mapa, oznaczenia miejsc i proponowane trasy mają charakter informacyjny. Dane mogą być niepełne, niedokładne lub nieaktualne. Samo oznaczenie wyciągu lub trasy na mapie nie oznacza, że można z nich korzystać. Nawet jeśli widzisz status, zmiany mogą pojawić się z opóźnieniem.</p>
-    <p>W przypadku Bukowela Deya regularnie pobiera dane z ośrodka. Na mapach ośrodków Szczyrk, Zieleniec i Białka Tatrzańska, jeśli są dostępne w twojej wersji aplikacji, statusy nie aktualizują się jeszcze automatycznie. Sprawdź informacje na stronach ośrodków — <a href="https://bukovel.com/status">Bukovel</a>, <a href="https://www.szczyrkowski.pl/resort/mapa-trasy-i-koleje">Szczyrk</a>, <a href="https://zieleniec.pl/zima/aktualne-warunki">Zieleniec</a>, <a href="https://bialkatatrzanska.pl/apps/map/">Białka Tatrzańska</a>.</p>
+    <p>W zależności od wersji aplikacji Deya regularnie sprawdza na stronie wybranego ośrodka, które wyciągi i trasy są czynne. Dane mogą być opóźnione lub obejmować tylko część ośrodka. Jeśli brakuje informacji o danym odcinku, wyznaczona trasa może prowadzić przez zamknięty teren. Sprawdź informacje na stronach ośrodków — <a href="https://bukovel.com/status">Bukovel</a>, <a href="https://www.szczyrkowski.pl/resort/mapa-trasy-i-koleje">Szczyrk</a>, <a href="https://zieleniec.pl/zima/aktualne-warunki">Zieleniec</a>, <a href="https://bialkatatrzanska.pl/apps/map/">Białka Tatrzańska</a>.</p>
     <p>Na stoku stosuj się do oznaczeń, komunikatów i poleceń obsługi. Weź pod uwagę pogodę, widoczność, warunki śniegowe i własne umiejętności. Nie wjeżdżaj na zamkniętą trasę, nawet jeśli aplikacja proponuje taki zjazd. Część danych o trasach i wyciągach pochodzi z <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>.</p>
     <h2>Grupy znajomych</h2>
     <p>Zapraszaj tylko osoby, którym ufasz. Każdy w grupie może zaprosić kolejne osoby. Nowe grupy działają przez 24 godziny. Link jest ważny przez godzinę lub krócej, jeśli grupa wygaśnie wcześniej. Gdy osoba, która założyła grupę, z niej wychodzi, grupa nadal działa. Udostępnianie lokalizacji jest dobrowolne. Szanuj prywatność innych. Nie używaj aplikacji do nękania ani śledzenia bez zgody.</p>
@@ -84,7 +96,7 @@ footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
     <p>Deya helps you plan routes, find lifts and see friends on the slopes. Features and coverage vary by resort and app version. The app is covered by <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s standard license agreement (EULA)</a>.</p>
     <h2>Maps, routes and lift status</h2>
     <p>Maps, places and suggested routes are for guidance. Data may be incomplete, inaccurate or outdated. A lift or run appearing on the map does not mean it is open. Even when a status is shown, changes on the slopes can take time to appear.</p>
-    <p>Deya periodically requests status data from Bukovel. Where the Szczyrk, Zieleniec and Białka Tatrzańska maps are available, they currently have no automatic status updates in Deya. Check the resort websites — <a href="https://bukovel.com/status">Bukovel</a>, <a href="https://www.szczyrkowski.pl/resort/mapa-trasy-i-koleje">Szczyrk</a>, <a href="https://zieleniec.pl/zima/aktualne-warunki">Zieleniec</a>, <a href="https://bialkatatrzanska.pl/apps/map/">Białka Tatrzańska</a>.</p>
+    <p>Depending on the app version, Deya periodically checks the selected resort’s website for lift and run conditions. Reports may be delayed or cover only part of the resort. When a status is unknown, a suggested route may include a closed section. Check the resort websites — <a href="https://bukovel.com/status">Bukovel</a>, <a href="https://www.szczyrkowski.pl/resort/mapa-trasy-i-koleje">Szczyrk</a>, <a href="https://zieleniec.pl/zima/aktualne-warunki">Zieleniec</a>, <a href="https://bialkatatrzanska.pl/apps/map/">Białka Tatrzańska</a>.</p>
     <p>Follow signs, notices and staff instructions on site. Consider weather, visibility, snow conditions and your ability. Stay off closed runs even if a suggested route includes them. Some ski run and lift data comes from <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>.</p>
     <h2>Friends groups</h2>
     <p>Invite only people you trust. All members can invite others. New groups last 24 hours. New links last up to one hour within that period. A group continues if its creator leaves. Sharing location is optional. Respect others’ privacy and do not use Deya for harassment or tracking without consent.</p>
@@ -95,10 +107,46 @@ footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
     <p>The developer does not operate the lifts, runs or venues and, to the extent permitted by law, is not responsible for their operation, condition or third-party actions. Any limits on liability for using information from Deya apply only as permitted by law and do not restrict statutory consumer rights. Send questions about Deya to <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>.</p>
     <footer><a href="../privacy/#en">Privacy</a><a href="../security/#en">Security</a><a href="../terms/#en" aria-current="page">Terms</a></footer>
   </article>
+  <article id="de" lang="de">
+    <nav><a href="../privacy/#de">Datenschutz</a><a href="../security/#de">Sicherheit</a><a href="../terms/#de" aria-current="page">Bedingungen</a></nav>
+    <h1>Nutzungsbedingungen</h1>
+    <time datetime="2026-12-26">Stand vom 26. Dezember 2026</time>
+    <p>Mit Deya kannst du Routen planen, Lifte finden und sehen, wo deine Freunde auf der Piste sind. Funktionsumfang und Abdeckung hängen vom Skigebiet und von der App-Version ab. Für die App gilt der <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard-Lizenzvertrag von Apple (EULA)</a>.</p>
+    <h2>Karten, Routen und Liftbetrieb</h2>
+    <p>Karten, Ortsangaben und Routenvorschläge dienen der Orientierung. Die Daten können unvollständig, ungenau oder veraltet sein. Dass ein Lift oder eine Piste auf der Karte erscheint, bedeutet nicht, dass der Lift in Betrieb oder die Piste geöffnet ist. Auch wenn der Status angezeigt wird, können Änderungen vor Ort erst mit Verzögerung sichtbar werden.</p>
+    <p>Je nach App-Version prüft Deya regelmäßig auf der Website des ausgewählten Skigebiets, welche Lifte und Pisten geöffnet sind. Die Angaben können zeitverzögert eintreffen oder nur einen Teil des Skigebiets abdecken. Ist der Status unbekannt, kann eine vorgeschlagene Route über einen gesperrten Abschnitt führen. Informiere dich auf den Websites der Skigebiete <a href="https://bukovel.com/status">Bukovel</a>, <a href="https://www.szczyrkowski.pl/resort/mapa-trasy-i-koleje">Szczyrk</a>, <a href="https://zieleniec.pl/zima/aktualne-warunki">Zieleniec</a> und <a href="https://bialkatatrzanska.pl/apps/map/">Białka Tatrzańska</a>.</p>
+    <p>Beachte die Beschilderung, Hinweise und Anweisungen des Personals vor Ort. Berücksichtige Wetter, Sicht, Schneeverhältnisse und dein eigenes Können. Befahre keine gesperrten Pisten, auch wenn sie Teil eines Routenvorschlags sind. Ein Teil der Pisten- und Liftdaten stammt von OpenStreetMap (<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap-Mitwirkende</a>).</p>
+    <h2>Gruppen in „Freunde“</h2>
+    <p>Lade nur Personen ein, denen du vertraust. Alle Mitglieder können weitere Personen einladen. Neue Gruppen bestehen 24 Stunden. Innerhalb dieser Zeit gelten neue Links höchstens eine Stunde. Die Gruppe bleibt bestehen, wenn die Person, die sie erstellt hat, austritt. Du entscheidest selbst, ob du deinen Standort teilst. Respektiere die Privatsphäre anderer. Nutze Deya nicht, um andere zu belästigen oder ohne ihre Einwilligung zu verfolgen.</p>
+    <h2>Abos und Zahlungen</h2>
+    <p>Deya kann Wochen- und Monatsabos anbieten. Bevor du einen Kauf bestätigst, siehst du den Preis, die Laufzeit und gegebenenfalls die Bedingungen für ein Probeabo. Ob du ein Probeabo nutzen kannst, richtet sich nach den Vorgaben von Apple. Apple wickelt die Zahlungen ab. Abos verlängern sich automatisch, wenn du sie nicht vor Ablauf des aktuellen Zeitraums kündigst.</p>
+    <p>Du kannst dein Abo in den Einstellungen deines Apple Accounts verwalten. Wenn du keine Verlängerung nach dem Probezeitraum möchtest, kündige mindestens 24 Stunden vor dessen Ende. Durch das Löschen der App wird dein Abo nicht gekündigt. Für Zahlungen, Kündigungen und Erstattungen gelten die Bedingungen von Apple und das anwendbare Recht. <a href="https://support.apple.com/de-de/118428">So kündigst du ein Abo</a></p>
+    <h2>Haftung und Kontakt</h2>
+    <p>Der Entwickler betreibt weder die Lifte und Pisten noch die örtlichen Einrichtungen. Soweit gesetzlich zulässig, haftet er weder für deren Betrieb und Zustand noch für Handlungen Dritter. Haftungsbeschränkungen für die Nutzung von Informationen aus Deya gelten nur im gesetzlich zulässigen Umfang und schränken deine gesetzlichen Verbraucherrechte nicht ein. Bei Fragen zu Deya erreichst du uns unter <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>.</p>
+    <footer><a href="../privacy/#de">Datenschutz</a><a href="../security/#de">Sicherheit</a><a href="../terms/#de" aria-current="page">Bedingungen</a></footer>
+  </article>
+  <article id="it" lang="it">
+    <nav><a href="../privacy/#it">Privacy</a><a href="../security/#it">Sicurezza</a><a href="../terms/#it" aria-current="page">Termini</a></nav>
+    <h1>Termini di utilizzo</h1>
+    <time datetime="2026-12-26">Ultimo aggiornamento il 26 dicembre 2026</time>
+    <p>Deya ti aiuta a pianificare i percorsi, trovare gli impianti di risalita e vedere dove sono i tuoi amici sulle piste. Le funzioni e la copertura variano in base al comprensorio e alla versione dell’app. All’app si applica il <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">contratto di licenza standard di Apple (EULA)</a>.</p>
+    <h2>Mappe, percorsi e stato degli impianti</h2>
+    <p>Le mappe, i punti di interesse e i percorsi suggeriti servono per orientarti. I dati possono essere incompleti, imprecisi o non aggiornati. La presenza di un impianto o di una pista sulla mappa non ne garantisce l’apertura. Anche quando lo stato è indicato, le variazioni sul posto possono comparire in ritardo.</p>
+    <p>A seconda della versione dell’app, Deya verifica periodicamente sul sito del comprensorio selezionato quali impianti e piste sono aperti. I dati possono arrivare in ritardo o coprire solo una parte del comprensorio. Se lo stato è sconosciuto, il percorso suggerito può includere un tratto chiuso. Controlla le informazioni sui siti dei comprensori di <a href="https://bukovel.com/status">Bukovel</a>, <a href="https://www.szczyrkowski.pl/resort/mapa-trasy-i-koleje">Szczyrk</a>, <a href="https://zieleniec.pl/zima/aktualne-warunki">Zieleniec</a> e <a href="https://bialkatatrzanska.pl/apps/map/">Białka Tatrzańska</a>.</p>
+    <p>Segui la segnaletica, gli avvisi e le istruzioni del personale sul posto. Tieni conto del meteo, della visibilità, delle condizioni della neve e delle tue capacità. Non percorrere piste chiuse, anche se fanno parte di un itinerario suggerito. Alcuni dati sulle piste e sugli impianti provengono da OpenStreetMap (<a href="https://www.openstreetmap.org/copyright">© collaboratori di OpenStreetMap</a>).</p>
+    <h2>Gruppi in «Amici»</h2>
+    <p>Invita solo persone di cui ti fidi. Tutti i membri possono invitare altre persone. I nuovi gruppi durano 24 ore. Entro questo periodo, i nuovi link sono validi per un’ora al massimo. Il gruppo resta attivo anche se chi lo ha creato esce. Condividere la posizione è facoltativo. Rispetta la privacy degli altri e non usare Deya per molestare qualcuno o seguirne gli spostamenti senza il suo consenso.</p>
+    <h2>Abbonamenti e pagamenti</h2>
+    <p>Deya può offrire abbonamenti settimanali e mensili. Prima di confermare l’acquisto vedrai il prezzo, la durata e le condizioni dell’eventuale periodo di prova. I requisiti per accedere alla prova sono stabiliti da Apple, che gestisce anche i pagamenti. L’abbonamento si rinnova automaticamente se non lo annulli prima della fine del periodo in corso.</p>
+    <p>Puoi gestire l’abbonamento nelle impostazioni del tuo Apple Account. Per evitare il rinnovo dopo la prova, annulla l’abbonamento almeno 24 ore prima della fine del periodo di prova. Eliminare l’app non annulla l’abbonamento. Ai pagamenti, alle cancellazioni e ai rimborsi si applicano le condizioni di Apple e la normativa vigente. <a href="https://support.apple.com/it-it/118428">Come annullare un abbonamento</a></p>
+    <h2>Responsabilità e contatti</h2>
+    <p>Lo sviluppatore non gestisce gli impianti, le piste o i locali e, nei limiti consentiti dalla legge, non risponde del loro funzionamento, delle loro condizioni o delle azioni di terzi. Eventuali limitazioni di responsabilità per l’uso delle informazioni fornite da Deya valgono solo nei limiti consentiti dalla legge e non pregiudicano i diritti dei consumatori previsti dalla normativa vigente. Per domande su Deya scrivi a <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>.</p>
+    <footer><a href="../privacy/#it">Privacy</a><a href="../security/#it">Sicurezza</a><a href="../terms/#it" aria-current="page">Termini</a></footer>
+  </article>
 </main>
 <script>
 function selectLanguage(){
-  const options = ['uk','pl','en'];
+  const options = ['uk','pl','en','de','it'];
   const requested = location.hash.slice(1);
   const preferred = (navigator.languages || [navigator.language]).map(l => l.split('-')[0]);
   const language = options.includes(requested) ? requested : preferred.find(l => options.includes(l)) || 'uk';

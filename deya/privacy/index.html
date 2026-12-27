@@ -32,6 +32,18 @@ p{margin:12px 0 18px}
 time+p{font-size:1.08em;color:var(--ink);margin-top:22px}
 footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
 @media(max-width:540px){main{padding:14px 10px 28px}header{gap:3px;margin-bottom:12px}.brand{font-size:20px;gap:6px}svg{width:30px;height:30px}article{padding:15px 18px 12px;border-radius:21px}nav,footer{font-size:14px;justify-content:space-between;gap:0}nav a,footer a,header a{padding:0 6px}.langs{font-size:13px}nav{padding-bottom:12px}h1{margin-top:23px}body{font-size:16px}}
+@media(max-width:540px){
+  .langs{width:100%;justify-content:space-between}
+  .langs a{padding:0 4px}
+  h1,h2{hyphens:auto;overflow-wrap:anywhere}
+  h1:lang(de){font-size:clamp(1.375rem,7.1vw,1.7rem)}
+}
+@media(max-width:360px){
+  .langs{gap:0;font-size:12px}
+  .langs a{padding:0 2px}
+  nav:lang(de),footer:lang(de){font-size:13px}
+  nav:lang(de) a,footer:lang(de) a{padding:0 4px}
+}
 @media(prefers-color-scheme:dark){:root{--bg:#10151c;--ink:#f4f8fc;--body:#d6e1ec;--quiet:#a5b7cb;--link:#8bc6ff;--sheet:#1b2430;--line:#324358;--tint:#233f5b}}
   </style>
 </head>
@@ -39,7 +51,7 @@ footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
 <main>
   <header>
     <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="13" fill="#096fcf"/><path d="M5 29 15 12l4 7 5-10 11 20H5Z" fill="#fff"/><path d="M13 29c12-6 4-7 14-10-5 4 3 6-5 10" fill="#5ab6ff"/></svg><span>Дея</span></div>
-    <div class="langs"><a lang="uk" hreflang="uk" href="#uk">Українська</a><a lang="pl" hreflang="pl" href="#pl">Polski</a><a lang="en" hreflang="en" href="#en">English</a></div>
+    <div class="langs"><a lang="uk" hreflang="uk" href="#uk">Українська</a><a lang="pl" hreflang="pl" href="#pl">Polski</a><a lang="en" hreflang="en" href="#en">English</a><a lang="de" hreflang="de" href="#de">Deutsch</a><a lang="it" hreflang="it" href="#it">Italiano</a></div>
   </header>
   <article id="uk" lang="uk">
     <nav><a href="../privacy/#uk" aria-current="page">Приватність</a><a href="../security/#uk">Безпека</a><a href="../terms/#uk">Умови</a></nav>
@@ -116,10 +128,60 @@ footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
     <p>Email <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a> to ask about retention or transfers, request a copy, correct your information or request deletion. Depending on applicable law, you may also withdraw consent, object to processing, request restriction or portability, and complain to a data protection authority. We publish changes here with the revision date.</p>
     <footer><a href="../privacy/#en" aria-current="page">Privacy</a><a href="../security/#en">Security</a><a href="../terms/#en">Terms</a></footer>
   </article>
+  <article id="de" lang="de">
+    <nav><a href="../privacy/#de" aria-current="page">Datenschutz</a><a href="../security/#de">Sicherheit</a><a href="../terms/#de">Bedingungen</a></nav>
+    <h1>Datenschutzerklärung</h1>
+    <time datetime="2026-12-26">Stand vom 26. Dezember 2026</time>
+    <p>Deya hilft dir, dich in Skigebieten zurechtzufinden. Du kannst die Karte nutzen, ohne deinen Standort mit Freunden zu teilen. Verantwortlich für die Verarbeitung personenbezogener Daten in Deya ist der Entwickler Arsenii Feshchenko. Du erreichst ihn unter <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>.</p>
+    <h2>Karten und Standort</h2>
+    <p>Mit deiner Erlaubnis nutzt Deya den Standort deines iPhones, um dir auf der Karte zu zeigen, wo du bist, und einen Startpunkt für deine Route vorzuschlagen. Vor dem Erstellen einer Einladung prüft die App diese Berechtigung. Allein dadurch, dass du den Zugriff erlaubst, teilst du deinen Standort noch nicht mit der Gruppe. Du kannst die Berechtigung in den iOS-Einstellungen ändern.</p>
+    <p>Die Karte wird von Mapbox bereitgestellt. Je nach Berechtigungen und Einstellungen kann Mapbox deinen genauen oder ungefähren Standort, Kennungen, Geräteinformationen und Daten zur Kartennutzung für die Bereitstellung der Karte und für Analysen verarbeiten. Kartendienste und die Websites der Skigebiete können deine IP-Adresse erhalten. Wenn du in der App ein Skigebiet auswählen kannst, wird deine Auswahl auf deinem Gerät gespeichert.</p>
+    <h2>Was deine Freunde sehen</h2>
+    <p>Wenn du die Standortfreigabe aktivierst, sendet Deya deine letzten Koordinaten, den Zeitpunkt der Messung und den Zeitpunkt der Aktualisierung an Google Firebase. Das kann auch im Hintergrund und bei gesperrtem Bildschirm geschehen. Jeder neue Standort ersetzt den vorherigen in deinem Mitgliedseintrag. Alle Mitglieder der aktiven Gruppe können deinen Standort auf der Karte sehen, auch wenn sie erst später beitreten.</p>
+    <p>Wenn du unter „Freunde“ die Standortfreigabe ausschaltest, stoppt Deya die Aktualisierungen und fordert die Löschung deines Standorts an. Verlässt du die Gruppe, fordert Deya auch die Löschung deines Mitgliedseintrags an. Ohne Internetverbindung können sich Änderungen auf dem Server verzögern. Nach 10 Minuten ohne Aktualisierung blendet Deya die Markierung aus. Dadurch allein wird der Eintrag auf dem Server nicht gelöscht.</p>
+    <h2>Profil, Einladungen und Mitteilungen</h2>
+    <p>Deya speichert dein Profil auf deinem Gerät. Für die Gruppenmitgliedschaft speichert Firebase deinen Anzeigenamen, deine Avatarfarbe, die Einstellung zur Standortfreigabe und gegebenenfalls ein Foto aus einer früheren App-Version. Die Gruppenmitglieder können dein Profil sehen. Das Foto kannst du in den Einstellungen entfernen. Mitglieder, die Mitteilungen erlaubt haben, können beim Beitritt eine Nachricht mit deinem Namen erhalten. Sie enthält keine Koordinaten.</p>
+    <p>Die Vorschau der Einladung zeigt den Namen der Person, die sie verschickt hat. Wer den vollständigen, gültigen Link hat, kann beitreten. Neue Links gelten höchstens eine Stunde. Sie verfallen früher, wenn die Gruppe endet oder die einladende Person austritt. Um den Zugriff zu prüfen und Mitteilungen zu versenden, verarbeitet Firebase die Kennungen der Einladung, der Gruppe und der Mitglieder sowie den Zeitpunkt des Beitritts. Nachrichtendienste können Vorschauen länger im Zwischenspeicher behalten.</p>
+    <p>Für den Versand über Firebase Cloud Messaging und Apple speichert Firebase, ob du Mitteilungen erlaubt hast, und bei erteilter Erlaubnis ein Geräte-Token. Erkennt Deya, dass du Mitteilungen in iOS deaktiviert hast, fordert die App die Entfernung des Tokens aus dem Geräteeintrag an.</p>
+    <h2>Installationsdaten, Analysen und Feedback</h2>
+    <p>Firebase Authentication vergibt eine Kennung, ohne dass du dich mit einer E-Mail-Adresse registrieren musst. Sie verknüpft die Installation mit deiner Gruppenmitgliedschaft, deinen Mitteilungseinstellungen und deinem Feedback. Um zu verstehen, wie die App genutzt wird, erfassen wir in Firebase die iOS- und App-Version, die Build-Nummer, deine Spracheinstellungen, die Zeitzone, den Erstellungszeitpunkt des Eintrags und die letzte Aktivität.</p>
+    <p>In der App-Store-Version erfasst Google Analytics for Firebase Interaktionen wie den Wechsel der Kartenansicht. Firebase und Mapbox können Kennungen, Geräteinformationen sowie Leistungs- und Diagnosedaten verarbeiten. Wenn du Feedback sendest, speichert Firebase den Text, die Kennung der Einsendung, den Zeitpunkt und den Zustellstatus. Der Text wird per E-Mail an den Entwickler weitergeleitet.</p>
+    <h2>Käufe und Dienstleister</h2>
+    <p>Apple wickelt Zahlungen ab und stellt Deya Informationen zur Prüfung von Abonnements bereit. Diese Seiten werden auf GitHub Pages gehostet. GitHub protokolliert aus Sicherheitsgründen IP-Adressen. Dienstleister können Daten außerhalb deines Landes verarbeiten, auch in den USA. Informationen zur Verarbeitung und zu den Schutzmaßnahmen findest du bei <a href="https://policies.google.com/privacy">Google</a>, <a href="https://firebase.google.com/support/privacy">Firebase</a>, <a href="https://www.mapbox.com/legal/privacy">Mapbox</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a> und <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
+    <h2>Speicherdauer und deine Rechte</h2>
+    <p>Neue Gruppen bestehen ab ihrer Erstellung 24 Stunden lang. Für ältere Gruppen gilt weiterhin die ursprüngliche Ablaufzeit. Nach Ablauf der Gruppe können Mitglieder über den Dienst nicht mehr auf die Gruppendaten zugreifen. Einträge zu Gruppen, Mitgliedschaften, Einladungen und Beitritten haben eine Ablaufzeit. Die Löschung aus Firebase kann später erfolgen. Für Installationsdaten, Feedback, Analysedaten und E-Mails gelten eigene Speicherfristen, die über das Ende der Gruppe hinausgehen können.</p>
+    <p>Schreib an <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>, wenn du Fragen zur Speicherdauer oder zur Datenübermittlung hast, eine Kopie deiner Daten erhalten möchtest oder deine Daten berichtigen oder löschen lassen willst. Je nach geltendem Recht kannst du außerdem deine Einwilligung widerrufen, der Verarbeitung widersprechen, deren Einschränkung oder die Übertragbarkeit deiner Daten verlangen und dich bei einer Datenschutzbehörde beschweren. Änderungen veröffentlichen wir hier mit dem Datum der Überarbeitung.</p>
+    <footer><a href="../privacy/#de" aria-current="page">Datenschutz</a><a href="../security/#de">Sicherheit</a><a href="../terms/#de">Bedingungen</a></footer>
+  </article>
+  <article id="it" lang="it">
+    <nav><a href="../privacy/#it" aria-current="page">Privacy</a><a href="../security/#it">Sicurezza</a><a href="../terms/#it">Termini</a></nav>
+    <h1>Informativa sulla privacy</h1>
+    <time datetime="2026-12-26">Ultimo aggiornamento il 26 dicembre 2026</time>
+    <p>Deya ti aiuta a orientarti nei comprensori sciistici. Puoi consultare la mappa senza condividere la tua posizione con gli amici. Il titolare del trattamento dei dati personali in Deya è lo sviluppatore Arsenii Feshchenko. Puoi contattarlo all’indirizzo <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>.</p>
+    <h2>Mappe e posizione</h2>
+    <p>Con il tuo consenso, Deya usa la posizione del tuo iPhone per mostrarti dove ti trovi e suggerirti un punto di partenza per il percorso. Prima di creare un invito, l’app verifica di avere questa autorizzazione. Consentire l’accesso alla posizione non comporta di per sé la condivisione con il gruppo. Puoi modificare l’autorizzazione nelle impostazioni di iOS.</p>
+    <p>La mappa è fornita da Mapbox. A seconda delle autorizzazioni e delle impostazioni, Mapbox può trattare la posizione precisa o approssimativa, gli identificativi, le informazioni sul dispositivo e i dati sull’uso della mappa per fornire il servizio cartografico e svolgere analisi. I servizi cartografici e i siti dei comprensori possono ricevere il tuo indirizzo IP. Se l’app consente di scegliere il comprensorio, la tua scelta viene salvata sul dispositivo.</p>
+    <h2>Cosa vedono gli amici</h2>
+    <p>Quando attivi la condivisione, Deya invia a Google Firebase le ultime coordinate rilevate, l’ora del rilevamento e quella dell’aggiornamento. L’invio può continuare in background e con lo schermo bloccato. Ogni nuova posizione sostituisce la precedente nei dati relativi alla tua partecipazione al gruppo. Tutti i membri del gruppo attivo, anche quelli che entrano in un secondo momento, possono vedere la tua posizione sulla mappa.</p>
+    <p>Per interrompere gli aggiornamenti e richiedere la cancellazione della posizione, disattiva la condivisione in «Amici». Se esci dal gruppo, Deya richiede anche la cancellazione dei dati relativi alla tua partecipazione. Se sei offline, le modifiche sul server possono subire ritardi. Dopo 10 minuti senza aggiornamenti, Deya nasconde l’indicatore sulla mappa. Questa operazione da sola non cancella i dati dal server.</p>
+    <h2>Profilo, inviti e notifiche</h2>
+    <p>Deya salva il profilo sul tuo dispositivo. Per gestire la tua partecipazione al gruppo, Firebase memorizza il nome visualizzato, il colore dell’avatar, l’impostazione di condivisione della posizione e l’eventuale foto conservata da una versione precedente. I membri possono vedere il tuo profilo. Puoi rimuovere la foto nelle impostazioni. Quando entri nel gruppo, chi ha autorizzato le notifiche può ricevere un avviso con il tuo nome, senza le coordinate.</p>
+    <p>L’anteprima dell’invito mostra il nome di chi lo ha inviato. Chiunque abbia il link completo e valido può entrare nel gruppo. I nuovi link sono validi per un’ora al massimo e scadono prima se il gruppo termina o se chi ha inviato l’invito esce dal gruppo. Per verificare l’accesso e inviare notifiche, Firebase tratta gli identificativi dell’invito, del gruppo e dei membri, oltre all’ora di ingresso nel gruppo. I servizi di messaggistica possono conservare le anteprime nella cache più a lungo.</p>
+    <p>Per inviare notifiche tramite Firebase Cloud Messaging e Apple, Firebase memorizza lo stato dell’autorizzazione alle notifiche e, se le hai consentite, un token del dispositivo. Quando rileva che hai disattivato le notifiche in iOS, Deya richiede la rimozione del token dai dati del dispositivo.</p>
+    <h2>Dati di installazione, analisi e feedback</h2>
+    <p>Firebase Authentication assegna un identificativo senza richiedere una registrazione tramite email. L’identificativo collega l’installazione alla tua partecipazione al gruppo, alle impostazioni delle notifiche e al feedback. Per capire come viene usata l’app, registriamo in Firebase le versioni di iOS e dell’app, il numero della build, le preferenze linguistiche, il fuso orario, la data e l’ora di creazione del record e l’ultima attività.</p>
+    <p>Nella versione distribuita tramite l’App Store, Google Analytics for Firebase registra interazioni come il cambio di visualizzazione della mappa. Firebase e Mapbox possono trattare identificativi, informazioni sul dispositivo, dati sulle prestazioni e dati diagnostici. Se invii un feedback, Firebase ne memorizza il testo, l’identificativo e l’ora di invio e lo stato di consegna. Il testo viene inoltrato via email allo sviluppatore.</p>
+    <h2>Acquisti e fornitori di servizi</h2>
+    <p>Apple gestisce i pagamenti e fornisce a Deya le informazioni necessarie per verificare gli abbonamenti. Queste pagine sono ospitate su GitHub Pages, dove GitHub registra gli indirizzi IP per motivi di sicurezza. I fornitori possono trattare i dati al di fuori del tuo Paese, anche negli Stati Uniti. Per informazioni sul trattamento e sulle misure di protezione, consulta le pagine di <a href="https://policies.google.com/privacy">Google</a>, <a href="https://firebase.google.com/support/privacy">Firebase</a>, <a href="https://www.mapbox.com/legal/privacy">Mapbox</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a> e <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
+    <h2>Conservazione dei dati e diritti</h2>
+    <p>I nuovi gruppi durano 24 ore dalla creazione. I gruppi precedenti mantengono la scadenza originaria. Alla scadenza del gruppo, i membri non possono più accedere ai suoi dati tramite il servizio. I dati relativi a gruppi, partecipazioni, inviti e ingressi hanno una scadenza. La cancellazione da Firebase può avvenire in un secondo momento. I dati di installazione, i feedback, i dati di analisi e le email hanno tempi di conservazione distinti e possono essere conservati oltre la durata del gruppo.</p>
+    <p>Scrivi a <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a> per informazioni sulla conservazione o sul trasferimento dei dati, per ottenerne una copia o per chiederne la rettifica o la cancellazione. In base alla normativa applicabile puoi anche revocare il consenso, opporti al trattamento, chiederne la limitazione, richiedere la portabilità dei dati e presentare un reclamo a un’autorità di controllo per la protezione dei dati. Pubblicheremo qui le modifiche con la data di aggiornamento.</p>
+    <footer><a href="../privacy/#it" aria-current="page">Privacy</a><a href="../security/#it">Sicurezza</a><a href="../terms/#it">Termini</a></footer>
+  </article>
 </main>
 <script>
 function selectLanguage(){
-  const options = ['uk','pl','en'];
+  const options = ['uk','pl','en','de','it'];
   const requested = location.hash.slice(1);
   const preferred = (navigator.languages || [navigator.language]).map(l => l.split('-')[0]);
   const language = options.includes(requested) ? requested : preferred.find(l => options.includes(l)) || 'uk';

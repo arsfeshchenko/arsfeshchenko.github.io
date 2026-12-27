@@ -32,6 +32,18 @@ p{margin:12px 0 18px}
 time+p{font-size:1.08em;color:var(--ink);margin-top:22px}
 footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
 @media(max-width:540px){main{padding:14px 10px 28px}header{gap:3px;margin-bottom:12px}.brand{font-size:20px;gap:6px}svg{width:30px;height:30px}article{padding:15px 18px 12px;border-radius:21px}nav,footer{font-size:14px;justify-content:space-between;gap:0}nav a,footer a,header a{padding:0 6px}.langs{font-size:13px}nav{padding-bottom:12px}h1{margin-top:23px}body{font-size:16px}}
+@media(max-width:540px){
+  .langs{width:100%;justify-content:space-between}
+  .langs a{padding:0 4px}
+  h1,h2{hyphens:auto;overflow-wrap:anywhere}
+  h1:lang(de){font-size:clamp(1.375rem,7.1vw,1.7rem)}
+}
+@media(max-width:360px){
+  .langs{gap:0;font-size:12px}
+  .langs a{padding:0 2px}
+  nav:lang(de),footer:lang(de){font-size:13px}
+  nav:lang(de) a,footer:lang(de) a{padding:0 4px}
+}
 @media(prefers-color-scheme:dark){:root{--bg:#10151c;--ink:#f4f8fc;--body:#d6e1ec;--quiet:#a5b7cb;--link:#8bc6ff;--sheet:#1b2430;--line:#324358;--tint:#233f5b}}
   </style>
 </head>
@@ -39,7 +51,7 @@ footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
 <main>
   <header>
     <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="13" fill="#096fcf"/><path d="M5 29 15 12l4 7 5-10 11 20H5Z" fill="#fff"/><path d="M13 29c12-6 4-7 14-10-5 4 3 6-5 10" fill="#5ab6ff"/></svg><span>Дея</span></div>
-    <div class="langs"><a lang="uk" hreflang="uk" href="#uk">Українська</a><a lang="pl" hreflang="pl" href="#pl">Polski</a><a lang="en" hreflang="en" href="#en">English</a></div>
+    <div class="langs"><a lang="uk" hreflang="uk" href="#uk">Українська</a><a lang="pl" hreflang="pl" href="#pl">Polski</a><a lang="en" hreflang="en" href="#en">English</a><a lang="de" hreflang="de" href="#de">Deutsch</a><a lang="it" hreflang="it" href="#it">Italiano</a></div>
   </header>
   <article id="uk" lang="uk">
     <nav><a href="../privacy/#uk">Приватність</a><a href="../security/#uk" aria-current="page">Безпека</a><a href="../terms/#uk">Умови</a></nav>
@@ -92,10 +104,44 @@ footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
     <p>Email <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a> privately. Describe what happened, when it happened and your app version. Do not include passwords, codes, full invitation links or anyone else’s coordinates. Hide names and locations in screenshots.</p>
     <footer><a href="../privacy/#en">Privacy</a><a href="../security/#en" aria-current="page">Security</a><a href="../terms/#en">Terms</a></footer>
   </article>
+  <article id="de" lang="de">
+    <nav><a href="../privacy/#de">Datenschutz</a><a href="../security/#de" aria-current="page">Sicherheit</a><a href="../terms/#de">Bedingungen</a></nav>
+    <h1>Sicherheit in der App und auf der Piste</h1>
+    <time datetime="2026-12-26">Stand vom 26. Dezember 2026</time>
+    <p>Wenn du deinen Standort nicht mehr zeigen möchtest, öffne „Freunde“ und schalte „Standort teilen“ aus. Um aus der Gruppe auszutreten, wähle „Gruppe verlassen“.</p>
+    <h2>Wenn ein Link in falsche Hände gerät</h2>
+    <p>Wer den vollständigen, gültigen Link hat, kann der Gruppe beitreten und alle darin geteilten Standorte sehen. Verschicke Einladungen deshalb nur privat. Die Mitglieder wählen ihren Namen und ihre Avatarfarbe selbst. Wenn du jemanden nicht erkennst, kläre außerhalb der App, wer es ist.</p>
+    <p>Falls jemand unerwartet der Gruppe beitritt, schalte die Standortfreigabe aus und informiere deine Freunde. Verlasse bei Bedarf die Gruppe und erstelle eine neue. Wenn eine Einladung abläuft, bleiben die bisherigen Mitglieder in der Gruppe. Auch wenn jemand austritt, besteht die Gruppe für die anderen weiter.</p>
+    <h2>Wer Zugriff hat</h2>
+    <p>Deya überträgt Gruppendaten über eine verschlüsselte Verbindung an Firebase. Firebase Authentication und die Zugriffsregeln von Firestore sorgen dafür, dass in der App nur Mitglieder der aktiven Gruppe die geteilten Standorte sehen können. Jedes Mitglied kann nur das eigene Profil und den eigenen Standort ändern. Die Daten werden auf Servern verarbeitet. Andere Mitglieder können das, was sie sehen, zum Beispiel mit einem Screenshot festhalten.</p>
+    <p>Wenn du die Freigabe ausschaltest, sendet dein iPhone keine neuen Standortdaten mehr. Bist du offline, wird die Anfrage zum Löschen des letzten Standorts möglicherweise erst bei der nächsten Verbindung übermittelt. Öffne Deya erneut, sobald du online bist, und prüfe den Schalter „Standort teilen“. Du kannst den Standortzugriff auch in den iPhone-Einstellungen entziehen.</p>
+    <h2>Auf der Piste</h2>
+    <p>Eine Markierung auf der Karte zeigt den letzten bekannten Standort. Achte darauf, wie lange die letzte Aktualisierung zurückliegt. GPS-Empfang, Netzabdeckung, Akkustand und Einschränkungen von iOS können die Genauigkeit und die Häufigkeit der Aktualisierungen beeinflussen. Wende dich im Notfall an die Pistenrettung oder rufe den örtlichen Notruf an. Deya sendet keinen Notruf.</p>
+    <h2>Ein Sicherheitsproblem melden</h2>
+    <p>Schreib uns vertraulich an <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>. Beschreibe, was wann passiert ist und welche App-Version du verwendest. Sende keine Passwörter, Codes, vollständigen Einladungslinks oder Koordinaten anderer Personen. Mach Namen und Standorte auf Screenshots unkenntlich.</p>
+    <footer><a href="../privacy/#de">Datenschutz</a><a href="../security/#de" aria-current="page">Sicherheit</a><a href="../terms/#de">Bedingungen</a></footer>
+  </article>
+  <article id="it" lang="it">
+    <nav><a href="../privacy/#it">Privacy</a><a href="../security/#it" aria-current="page">Sicurezza</a><a href="../terms/#it">Termini</a></nav>
+    <h1>Sicurezza nell’app e sulle piste</h1>
+    <time datetime="2026-12-26">Ultimo aggiornamento il 26 dicembre 2026</time>
+    <p>Per non mostrare più la tua posizione, apri «Amici» e disattiva «Condividi posizione». Per lasciare il gruppo, scegli «Esci dal gruppo».</p>
+    <h2>Se il link finisce nelle mani sbagliate</h2>
+    <p>Chiunque abbia il link completo e valido può entrare nel gruppo e vedere le posizioni condivise. Invia gli inviti in privato. Ogni membro sceglie il proprio nome e il colore dell’avatar. Se non riconosci qualcuno, verifica chi è usando un altro canale.</p>
+    <p>Se nel gruppo compare una persona che non ti aspettavi, disattiva la condivisione e avvisa gli amici. Se necessario, esci dal gruppo e creane uno nuovo. Quando l’invito scade, chi è già entrato resta nel gruppo. Se una persona esce, il gruppo rimane attivo per gli altri.</p>
+    <h2>Chi ha accesso ai dati</h2>
+    <p>Deya trasmette i dati del gruppo a Firebase tramite una connessione cifrata. Grazie a Firebase Authentication e alle regole di accesso di Firestore, solo i membri del gruppo attivo possono vedere nell’app le posizioni condivise. Ogni membro può modificare solo il proprio profilo e la propria posizione. I dati vengono elaborati sui server. Gli altri membri possono conservare ciò che vedono, ad esempio con uno screenshot.</p>
+    <p>Quando disattivi la condivisione, il tuo iPhone smette di inviare aggiornamenti. Se sei offline, la richiesta di cancellazione dell’ultima posizione potrebbe rimanere in attesa finché non torni online. Quando la connessione è di nuovo disponibile, riapri Deya e controlla l’interruttore «Condividi posizione». Puoi anche revocare l’accesso alla posizione nelle impostazioni dell’iPhone.</p>
+    <h2>Sulle piste</h2>
+    <p>L’indicatore sulla mappa mostra l’ultima posizione nota. Controlla quanto tempo è passato dall’ultimo aggiornamento. La ricezione GPS, la copertura di rete, il livello della batteria e le limitazioni di iOS possono influire sulla precisione e sulla frequenza degli aggiornamenti. In caso di emergenza, contatta il soccorso piste o i servizi di emergenza locali. Deya non invia richieste di soccorso.</p>
+    <h2>Come segnalare un problema di sicurezza</h2>
+    <p>Scrivi in privato a <a href="mailto:ars.feshchenko@gmail.com">ars.feshchenko@gmail.com</a>. Descrivi cosa è successo, quando è successo e quale versione dell’app usi. Non includere password, codici, link di invito completi o coordinate di altre persone. Oscura i nomi e le posizioni negli screenshot.</p>
+    <footer><a href="../privacy/#it">Privacy</a><a href="../security/#it" aria-current="page">Sicurezza</a><a href="../terms/#it">Termini</a></footer>
+  </article>
 </main>
 <script>
 function selectLanguage(){
-  const options = ['uk','pl','en'];
+  const options = ['uk','pl','en','de','it'];
   const requested = location.hash.slice(1);
   const preferred = (navigator.languages || [navigator.language]).map(l => l.split('-')[0]);
   const language = options.includes(requested) ? requested : preferred.find(l => options.includes(l)) || 'uk';
